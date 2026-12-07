@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Baskerville:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/styles.css?v=2e527346fe71">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=35df82f8c87c">
 </head>
 <body>
 <a class="skip-link" href="#main">{{ copy.skip_to_content }}</a>
@@ -49,7 +49,7 @@
 <main id="main">
   <section class="hero section-shell">
     <div class="hero-copy reveal">
-      <p class="eyebrow">E-Commerce · Customer Journey · UX · SEO</p>
+      <p class="eyebrow">{{ copy.positioning }}</p>
       <h1>{{ copy.i_look_at_the }} <em>{{ copy.full_journey }}</em> {{ copy.not_just_isolated_touchpoints }}</h1>
       <p class="hero-lede">{{ copy.i_connect_customer_understanding_data_and_implementatio }}</p>
       <div class="hero-actions">
@@ -71,7 +71,7 @@
       <div class="profile-info">
         <p class="profile-label">{{ copy.profile_snapshot }}</p>
         <h2>Winnie Griesbach</h2>
-        <p class="profile-role">SEO · E-Commerce · Customer Journey · UX</p>
+        <p class="profile-role">{{ copy.positioning }}</p>
         <div class="profile-facts">
           <div><strong>{{ copy.based_in }}</strong><span>{{ copy.germany }}</span></div>
           <div><strong>{{ copy.works_across }}</strong><span>{{ copy.people_data_process_and_experience }}</span></div>
@@ -104,6 +104,15 @@
     </a>
   </section>
 
+  <section id="selected-work" class="section-shell section-space-sm">
+    <div class="section-heading compact reveal"><p class="eyebrow">{{ copy.selected_work }}</p><h2>{{ copy.selected_work_title }}</h2></div>
+    <div class="selected-case-grid">
+      <a class="journey-card reveal" href="#case-study"><h3>{{ copy.selected_ddz_title }}</h3><p>{{ copy.selected_ddz_text }}</p><strong>{{ copy.read_case }}</strong></a>
+      <a class="journey-card reveal" href="#performance"><h3>{{ copy.selected_analytics_title }}</h3><p>{{ copy.selected_analytics_text }}</p><strong>{{ copy.read_case }}</strong></a>
+      <a class="journey-card reveal" href="#zs24-case"><h3>{{ copy.selected_zs_title }}</h3><p>{{ copy.selected_zs_text }}</p><strong>{{ copy.read_case }}</strong></a>
+    </div>
+  </section>
+
   <section class="principle section-shell section-space-sm reveal">
     <div>
       <p class="eyebrow">{{ copy.interface_principle }}</p>
@@ -127,6 +136,16 @@
       <p>{{ copy.i_build_and_test_this_work_myself_there_are_no_separate }}</p>
 
     </article>
+
+    <section class="case-scope" aria-labelledby="recent-ddz-heading">
+      <h3 id="recent-ddz-heading">{{ copy.dec_updates }}</h3>
+      <div class="audit-grid">
+        <article class="journey-card reveal"><h4>{{ copy.shipping_title }}</h4><p>{{ copy.shipping_text }}</p></article>
+        <article class="journey-card reveal"><h4>{{ copy.bundle_title }}</h4><p>{{ copy.bundle_text }}</p></article>
+        <article class="journey-card reveal"><h4>{{ copy.b2b_title }}</h4><p>{{ copy.b2b_text }}</p></article>
+        <article class="journey-card reveal"><h4>{{ copy.ddz_search_title }}</h4><p>{{ copy.ddz_search_text }}</p></article>
+      </div>
+    </section>
 
     <section class="case-audit case-scope" aria-labelledby="audit-heading">
       <h3 id="audit-heading">{{ copy.audit_title }}</h3>
@@ -486,6 +505,7 @@
         <p class="milestone-source">
           {{ copy.source_sistrix_zaehlerschrank24_de }}
         </p>
+        <p>{{ copy.zs_visibility_update }}</p>
       </div>
 
     </article>
@@ -538,6 +558,7 @@
     <h2>{{ copy.use_the_right_source_for_the_decision }}</h2>
     <p>{{ copy.shopify_records_actual_orders_and_revenue_ga4_and_googl }}</p>
   </div>
+  <article class="journey-card reveal"><h3>{{ copy.analytics_method }}</h3><p>{{ copy.analytics_method_text }}</p></article>
   <div class="milestone-grid">
     <article class="milestone-card reveal"><div class="milestone-content">
       <h3>{{ copy.commerce_and_tracking }}</h3>
@@ -570,6 +591,11 @@
       <p>{{ copy.zs24_qa_limits }}</p>
     </article>
   </div>
+  <div class="audit-grid">
+    <article class="journey-card reveal"><h3>{{ copy.zs_search_title }}</h3><p>{{ copy.zs_search_text }}</p></article>
+    <article class="journey-card reveal"><h3>{{ copy.zs_content_title }}</h3><p>{{ copy.zs_content_text }}</p></article>
+  </div>
+
 </section>
 
 <section id="product-analysis" class="product-analysis section-shell section-space">
@@ -643,6 +669,10 @@
 
 </section>
 
+  <aside id="early-project" class="section-shell section-space-sm">
+    <div class="journey-card reveal"><p class="eyebrow">{{ copy.teacher_kicker }}</p><h3>{{ copy.teacher_title }}</h3><p>{{ copy.teacher_text }}</p></div>
+  </aside>
+
   <section id="credentials" class="credentials section-shell section-space">
     <div class="section-heading compact reveal">
       <p class="eyebrow">{{ copy.selected_credentials }}</p>
@@ -650,6 +680,12 @@
       <p>{{ copy.i_use_training_as_a_foundation_then_deepen_it_through_h }}</p>
     </div>
     <div class="credential-grid">
+      <a class="credential-card reveal" href="/assets/credentials/ai-marketing-analytics-2026-12-04.webp" target="_blank" rel="noopener" aria-label="{{ copy.specialization_link | escape }}">
+        <span>{{ copy.specialization_date }}</span><h3>AI Marketing Analytics</h3>
+        <p class="credential-provider">{{ copy.specialization_provider }}</p>
+        <p>{{ copy.specialization_text }}</p><strong>{{ copy.specialization_link }}</strong>
+      </a>
+
       <a class="credential-card reveal" href="/assets/credentials/audience-attribution-analytics-2026-11-13.pdf" target="_blank" rel="noopener" aria-label="{{ copy.audience_course_pdf | escape }}">
         <span>{{ copy.audience_course_date }}</span>
         <h3>Audience &amp; Attribution Analytics</h3>

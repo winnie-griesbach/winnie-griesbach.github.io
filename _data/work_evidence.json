@@ -1,10 +1,121 @@
 [
   {
+    "id": "shipping-regression-december",
+    "project": "Dein-Doppelstabmattenzaun.de",
+    "system": "Shopify",
+    "areas": [
+      "CRO",
+      "E-Commerce",
+      "Technical Implementation"
+    ],
+    "milestone": "Corrected mixed-cart shipping charges and regression-tested checkout",
+    "problem": "Mixed freight and parcel carts could show inconsistent shipping charges.",
+    "solution": "Corrected shipping profiles and checked ten live-cart combinations, light-only carts and express-checkout handoffs on December 3, 2026. Mixed freight carts then showed one freight charge.",
+    "insight": "Configuration QA must cover real product combinations. Several overlapping changes prevent isolation of one proven cause."
+  },
+  {
+    "id": "post-bundle-consistency",
+    "project": "Dein-Doppelstabmattenzaun.de",
+    "system": "Shopify",
+    "areas": [
+      "Product / Tools",
+      "UX / Customer Journey",
+      "E-Commerce"
+    ],
+    "milestone": "Tested post bundles to keep fastening quantities in sync",
+    "problem": "Separate cart lines could leave fastening parts behind after a post was removed.",
+    "solution": "Tested bundle variants and visible contents notes across product pages, Price Check, configurator and cart in a theme copy.",
+    "insight": "December 3 handoff: 36 app bundles still require alignment, followed by live inventory and packing-list validation. Tested logic is not a confirmed live release."
+  },
+  {
+    "id": "b2b-vat-context",
+    "project": "Dein-Doppelstabmattenzaun.de",
+    "system": "Shopify",
+    "areas": [
+      "UX / Customer Journey",
+      "Technical Implementation",
+      "E-Commerce"
+    ],
+    "milestone": "Corrected B2B VAT wording in planning tools",
+    "problem": "Tools displayed net prices with a B2C VAT label, creating uncertainty before checkout.",
+    "solution": "Used customer context for the VAT label, tested with a B2B login and published December 7, 2026.",
+    "insight": "The correction addresses price communication. Checkout taxation was already correct."
+  },
+  {
+    "id": "ddz-search-december",
+    "project": "Dein-Doppelstabmattenzaun.de",
+    "system": "Shopify",
+    "areas": [
+      "SEO",
+      "Analytics"
+    ],
+    "milestone": "Documented broader product and guide visibility",
+    "problem": "A young shop needed current, dated search evidence.",
+    "solution": "December 3 SISTRIX snapshot: 112 worldwide keywords, 106 German keywords and Visibility Index 0.0004.",
+    "insight": "External visibility indicators are not sales, GA4 sessions or isolated causal proof of a redesign."
+  },
+  {
+    "id": "zs24-page-type-analysis",
+    "project": "Zaehlerschrank24.de",
+    "system": "Magento",
+    "areas": [
+      "SEO",
+      "Analytics",
+      "E-Commerce"
+    ],
+    "milestone": "Separated commercial-page growth from falling total search traffic",
+    "problem": "Aggregate traffic concealed different trends across page types.",
+    "solution": "Documented GSC year-over-year comparison, September 3–December 2: product/category clicks 132,430 to 157,745 (+19.1%); overall clicks down 8.1%.",
+    "insight": "The increase coincides with page improvements. It does not isolate their effect or prove revenue growth."
+  },
+  {
+    "id": "zs24-reusable-content",
+    "project": "Zaehlerschrank24.de",
+    "system": "Magento",
+    "areas": [
+      "SEO",
+      "UX / Customer Journey",
+      "E-Commerce"
+    ],
+    "milestone": "Defined reusable category and manufacturer-page patterns",
+    "problem": "Content maintenance needed a consistent structure across a large catalog.",
+    "solution": "Defined a category-page standard and worked with the developer on FAQ and linking widgets; manufacturer-page and FAQ destination work continues in the relaunch shop.",
+    "insight": "Partly implemented templates do not imply a completed live relaunch."
+  },
+  {
+    "id": "zs24-data-quality",
+    "project": "Zaehlerschrank24.de",
+    "system": "Magento",
+    "areas": [
+      "SEO",
+      "Technical Implementation",
+      "Product / Tools"
+    ],
+    "milestone": "Identified catalog data quality risks before migration",
+    "problem": "Variant families depended on consistent product identifiers, visibility and attributes.",
+    "solution": "Analyzed the 933-product export and documented 212 manufacturer numbers with missing leading zeros, 31 products without categories and 19 not individually visible.",
+    "insight": "These are findings requiring follow-up, not a claim that every affected record has been repaired."
+  },
+  {
+    "id": "seasonal-budget-review",
+    "project": "Dein-Doppelstabmattenzaun.de",
+    "system": "Shopify",
+    "areas": [
+      "Paid Media",
+      "Analytics",
+      "E-Commerce"
+    ],
+    "milestone": "Adapted campaign spending to a seasonal budget decision",
+    "problem": "Acquisition spending needed review ahead of the lower-demand holiday period.",
+    "solution": "Google Ads budget reduced November 14; OpenAI Ads campaign deactivated November 26.",
+    "insight": "These are documented spending decisions. No incremental return or conversion improvement is inferred."
+  },
+  {
     "id": "openai-ads-test",
     "milestone": "Set up an OpenAI Ads channel test",
     "problem": "A new acquisition channel needed a controlled setup and a clear measurement boundary.",
-    "solution": "Published the first campaign and prepared order-event measurement. Status as of November 11, 2026: provisioning; delivery, spend and attributed purchases unverified.",
-    "insight": "Campaign publication is a setup milestone. Performance requires actual delivery and attributable commerce data.",
+    "solution": "Set up a campaign and server-side order-event test. Campaign deactivated November 26, 2026. API validation was successful; verified delivery, spend and purchase attribution were not supplied.",
+    "insight": "Separate technical integration, campaign status and demonstrated business performance.",
     "areas": [
       "Paid Media",
       "Analytics",

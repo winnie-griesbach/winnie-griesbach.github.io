@@ -1,10 +1,121 @@
 [
   {
+    "id": "shipping-regression-december",
+    "project": "Dein-Doppelstabmattenzaun.de",
+    "system": "Shopify",
+    "areas": [
+      "CRO",
+      "E-Commerce",
+      "Technical Implementation"
+    ],
+    "milestone": "Versandkosten gemischter Warenkörbe korrigiert und Checkout geprüft",
+    "problem": "Gemischte Speditions- und Paketwarenkörbe konnten uneinheitliche Versandkosten zeigen.",
+    "solution": "Versandprofile korrigiert und am 3. Dezember 2026 zehn Live-Warenkorb-Kombinationen, Kleinteilkäufe und Express-Checkout-Übergaben geprüft. Gemischte Speditionswarenkörbe zeigten anschließend eine einzelne Frachtgebühr.",
+    "insight": "Konfigurations-QA braucht reale Produktkombinationen. Überlappende Änderungen erlauben keine isolierte, sicher bewiesene Einzelursache."
+  },
+  {
+    "id": "post-bundle-consistency",
+    "project": "Dein-Doppelstabmattenzaun.de",
+    "system": "Shopify",
+    "areas": [
+      "Product / Tools",
+      "UX / Customer Journey",
+      "E-Commerce"
+    ],
+    "milestone": "Pfosten-Bundles für konsistente Befestigungsmengen getestet",
+    "problem": "Separate Warenkorbpositionen konnten nach dem Entfernen eines Pfostens Befestigungsteile zurücklassen.",
+    "solution": "Bundle-Varianten und sichtbare Inhaltshinweise über Produktseite, Preischeck, Konfigurator und Warenkorb in einer Theme-Kopie getestet.",
+    "insight": "Stand der Übergabe vom 3. Dezember: 36 App-Bundles noch abzugleichen, danach Live-Prüfung von Bestand und Packliste. Getestete Logik ist noch kein bestätigter Livegang."
+  },
+  {
+    "id": "b2b-vat-context",
+    "project": "Dein-Doppelstabmattenzaun.de",
+    "system": "Shopify",
+    "areas": [
+      "UX / Customer Journey",
+      "Technical Implementation",
+      "E-Commerce"
+    ],
+    "milestone": "B2B-Mehrwertsteuer-Hinweise in Planungstools korrigiert",
+    "problem": "Tools zeigten Nettopreise mit B2C-Steuerhinweis und erzeugten Unsicherheit vor dem Checkout.",
+    "solution": "Steuerhinweis an den Kundenkontext gebunden, mit B2B-Login getestet und am 7. Dezember 2026 veröffentlicht.",
+    "insight": "Die Korrektur betrifft die Preiskommunikation. Die Steuerberechnung im Checkout war bereits korrekt."
+  },
+  {
+    "id": "ddz-search-december",
+    "project": "Dein-Doppelstabmattenzaun.de",
+    "system": "Shopify",
+    "areas": [
+      "SEO",
+      "Analytics"
+    ],
+    "milestone": "Breitere Produkt- und Ratgeber-Sichtbarkeit dokumentiert",
+    "problem": "Für den jungen Shop wurden aktuelle, datierte Suchnachweise benötigt.",
+    "solution": "SISTRIX-Snapshot vom 3. Dezember: 112 Keywords weltweit, 106 deutsche Keywords und Sichtbarkeitsindex 0,0004.",
+    "insight": "Externe Sichtbarkeitswerte sind weder Verkäufe noch GA4-Sitzungen oder isolierte Wirkungsnachweise des Redesigns."
+  },
+  {
+    "id": "zs24-page-type-analysis",
+    "project": "Zaehlerschrank24.de",
+    "system": "Magento",
+    "areas": [
+      "SEO",
+      "Analytics",
+      "E-Commerce"
+    ],
+    "milestone": "Wachstum kaufnaher Seiten vom Gesamttraffic getrennt",
+    "problem": "Gesamttraffic verdeckte unterschiedliche Entwicklungen der Seitentypen.",
+    "solution": "Dokumentierter GSC-Vorjahresvergleich, 3. September bis 2. Dezember: Produkt-/Kategorieklicks von 132.430 auf 157.745 (+19,1 %), Gesamtklicks minus 8,1 %.",
+    "insight": "Der Anstieg fällt zeitlich mit Seitenverbesserungen zusammen. Er isoliert deren Wirkung nicht und belegt kein Umsatzwachstum."
+  },
+  {
+    "id": "zs24-reusable-content",
+    "project": "Zaehlerschrank24.de",
+    "system": "Magento",
+    "areas": [
+      "SEO",
+      "UX / Customer Journey",
+      "E-Commerce"
+    ],
+    "milestone": "Wiederverwendbare Kategorie- und Herstellerseiten strukturiert",
+    "problem": "Die Inhaltspflege benötigte einen einheitlichen Aufbau für einen großen Katalog.",
+    "solution": "Kategorieseiten-Standard definiert und mit dem Entwickler FAQ- und Verlinkungswidgets erarbeitet. Herstellerseiten und FAQ-Ziele werden im Relaunch-Shop weiterentwickelt.",
+    "insight": "Teilweise umgesetzte Templates bedeuten keinen abgeschlossenen Live-Relaunch."
+  },
+  {
+    "id": "zs24-data-quality",
+    "project": "Zaehlerschrank24.de",
+    "system": "Magento",
+    "areas": [
+      "SEO",
+      "Technical Implementation",
+      "Product / Tools"
+    ],
+    "milestone": "Datenqualitätsrisiken vor der Katalogmigration erkannt",
+    "problem": "Variantenfamilien benötigen konsistente Artikelkennungen, Sichtbarkeit und Merkmale.",
+    "solution": "Im Export mit 933 Produkten unter anderem 212 Herstellernummern mit fehlender führender Null, 31 Artikel ohne Kategorie und 19 nicht einzeln sichtbare Artikel dokumentiert.",
+    "insight": "Das sind nachzuprüfende Befunde, keine Behauptung, dass alle betroffenen Datensätze bereits korrigiert wurden."
+  },
+  {
+    "id": "seasonal-budget-review",
+    "project": "Dein-Doppelstabmattenzaun.de",
+    "system": "Shopify",
+    "areas": [
+      "Paid Media",
+      "Analytics",
+      "E-Commerce"
+    ],
+    "milestone": "Kampagnenausgaben an eine saisonale Budgetentscheidung angepasst",
+    "problem": "Akquiseausgaben mussten vor der nachfrageschwächeren Feiertagszeit überprüft werden.",
+    "solution": "Google-Ads-Budget am 14. November reduziert, OpenAI-Ads-Kampagne am 26. November deaktiviert.",
+    "insight": "Das sind dokumentierte Ausgabenentscheidungen. Zusätzlicher Ertrag oder eine Conversion-Steigerung werden daraus nicht abgeleitet."
+  },
+  {
     "id": "openai-ads-test",
     "milestone": "OpenAI Ads als neuen Akquisekanal eingerichtet",
     "problem": "Ein neuer Akquisekanal benötigte einen kontrollierten Aufbau und eine klare Messgrenze.",
-    "solution": "Erste Kampagne veröffentlicht und Bestellereignisse für die Messung vorbereitet. Stand 11. November 2026: Bereitstellung; Auslieferung, Ausgaben und zugeordnete Käufe noch unbelegt.",
-    "insight": "Eine veröffentlichte Kampagne ist ein Einrichtungsmeilenstein. Performance braucht tatsächliche Auslieferung und zuordenbare Commerce-Daten.",
+    "solution": "Kampagne und serverseitigen Bestellereignis-Test eingerichtet. Kampagne am 26. November 2026 deaktiviert. API-Validierung erfolgreich; verifizierte Auslieferungs-, Ausgaben- und Kaufattributionsdaten lagen nicht vor.",
+    "insight": "Technische Integration, Kampagnenstatus und nachgewiesene Geschäftsleistung getrennt bewerten.",
     "areas": [
       "Paid Media",
       "Analytics",

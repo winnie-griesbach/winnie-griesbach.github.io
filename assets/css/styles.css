@@ -857,3 +857,10 @@ body:not(.evidence-ready) .evidence-table{min-width:780px}
 /* Three stages of product imagery; stack at small widths for readable previews. */
 .comparison-pair-three{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:680px){.comparison-pair-three{grid-template-columns:1fr}}
+
+/* Selected cases use the established card and typography system. */
+.selected-case-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+.selected-case-grid a{color:inherit;text-decoration:none}
+.selected-case-grid a:hover,.selected-case-grid a:focus-visible{border-color:var(--forest)}
+.selected-case-grid strong{display:inline-block;margin-top:18px;color:var(--forest)}
+@media(max-width:850px){.selected-case-grid{grid-template-columns:1fr}}

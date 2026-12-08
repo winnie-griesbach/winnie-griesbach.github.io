@@ -1,0 +1,152 @@
+[
+  {
+    "id": "ddz",
+    "domain": "dein-doppelstabmattenzaun.de",
+    "title": {
+      "en": "DDZ: organic search development",
+      "de": "DDZ: Entwicklung der Suchsichtbarkeit"
+    },
+    "snapshots": [
+      {
+        "date": "2026-12-08",
+        "index": {
+          "en": "0.0130",
+          "de": "0,0130"
+        },
+        "note": {
+          "en": "Products and guides rank for relevant searches. SISTRIX also reports 2 Google AI Mode and 2 AI Overviews citations. Its displayed change of over 200% has no confirmed comparison period here; it is not presented as growth since launch.",
+          "de": "Produkte und Ratgeber ranken für relevante Suchanfragen. SISTRIX weist außerdem je 2 Zitationen in Google AI Mode und AI Overviews aus. Für die angezeigte Veränderung von über 200 % ist der Vergleichszeitraum hier nicht bestätigt; sie wird nicht als Wachstum seit Launch dargestellt."
+        },
+        "worldwide": {
+          "en": "112",
+          "de": "112"
+        },
+        "germany": {
+          "en": "106",
+          "de": "106"
+        },
+        "image": "/assets/media/sistrix-ddz-2026-12-08.webp",
+        "image_alt": {
+          "en": "DDZ SISTRIX screenshot supplied December 8, 2026",
+          "de": "DDZ-SISTRIX-Screenshot, bereitgestellt am 8. Dezember 2026"
+        },
+        "width": 1198,
+        "height": 1864,
+        "preview": "/assets/media/sistrix-ddz-2026-12-08.webp"
+      },
+      {
+        "date": "2026-12-03",
+        "index": {
+          "en": "0.0004",
+          "de": "0,0004"
+        },
+        "note": {
+          "en": "Dated figures from the supplied project record: visibility across products and advisory content.",
+          "de": "Datierte Werte aus der bereitgestellten Projektdokumentation: Sichtbarkeit über Produkte und Ratgeberinhalte."
+        },
+        "worldwide": {
+          "en": "112",
+          "de": "112"
+        },
+        "germany": {
+          "en": "106",
+          "de": "106"
+        }
+      },
+      {
+        "date": "2026-09-24",
+        "index": {
+          "en": "0.0003",
+          "de": "0,0003"
+        },
+        "note": {
+          "en": "Early search visibility following the June launch and July design relaunch. The snapshot does not isolate the effect of any one change.",
+          "de": "Frühe Suchsichtbarkeit nach dem Launch im Juni und dem Design-Relaunch im Juli. Der Snapshot isoliert die Wirkung einzelner Änderungen nicht."
+        },
+        "worldwide": {
+          "en": "65",
+          "de": "65"
+        },
+        "germany": {
+          "en": "49",
+          "de": "49"
+        },
+        "image": "/assets/media/milestone-sistrix-ddz-2026-09-24.png",
+        "image_alt": {
+          "en": "Historical DDZ SISTRIX screenshot, September 24, 2026",
+          "de": "Historischer DDZ-SISTRIX-Screenshot vom 24. September 2026"
+        },
+        "width": 2048,
+        "height": 1798,
+        "preview": "/assets/media/optimized/milestone-sistrix-ddz-2026-09-24-960.webp"
+      }
+    ]
+  },
+  {
+    "id": "zs24",
+    "domain": "zaehlerschrank24.de",
+    "title": {
+      "en": "ZS24: search visibility through change",
+      "de": "ZS24: Suchsichtbarkeit im Wandel"
+    },
+    "snapshots": [
+      {
+        "date": "2026-12-08",
+        "index": {
+          "en": "3.096",
+          "de": "3,096"
+        },
+        "note": {
+          "en": "Visibility has declined from the earlier documented growth phase. I am working on content structure, technical diagnosis and relaunch preparation with a Magento developer. Selected figures are transcribed from the supplied screenshot; a relaunch effect is not yet established.",
+          "de": "Die Sichtbarkeit ist gegenüber der früher dokumentierten Wachstumsphase zurückgegangen. Ich arbeite mit einem Magento-Entwickler an Inhaltsstruktur, technischer Fehleranalyse und Relaunch-Vorbereitung. Die ausgewählten Kennzahlen sind aus dem bereitgestellten Screenshot übernommen; eine Relaunch-Wirkung steht noch nicht fest."
+        },
+        "worldwide": {
+          "en": "37,339",
+          "de": "37.339"
+        },
+        "germany": {
+          "en": "29,545",
+          "de": "29.545"
+        }
+      },
+      {
+        "date": "2026-12-04",
+        "index": {
+          "en": "3.185",
+          "de": "3,185"
+        },
+        "note": {
+          "en": "Dated figures from the supplied project record. Search performance is assessed by page type, alongside the ongoing relaunch preparation.",
+          "de": "Datierte Werte aus der bereitgestellten Projektdokumentation. Die Suchleistung wird nach Seitentyp eingeordnet, parallel zur laufenden Relaunch-Vorbereitung."
+        },
+        "worldwide": {
+          "en": "40,500",
+          "de": "40.500"
+        },
+        "germany": {
+          "en": "31,740",
+          "de": "31.740"
+        }
+      },
+      {
+        "date": "2026-08-31",
+        "index": {
+          "en": "3.491",
+          "de": "3,491"
+        },
+        "note": {
+          "en": "Historical chart point: visibility rose from 1.743 at the documented start of SEO work in June 2023 to 3.491 on August 31, 2026. The linked chart was captured later and marks those historical values.",
+          "de": "Historischer Messpunkt: Die Sichtbarkeit stieg von 1,743 zum dokumentierten Beginn der SEO-Arbeit im Juni 2023 auf 3,491 am 31. August 2026. Die verlinkte Grafik wurde später aufgenommen und markiert diese historischen Werte."
+        },
+        "image": "/assets/media/milestone-sistrix-zs24.png",
+        "image_alt": {
+          "en": "Historical ZS24 visibility chart marking June 2023 and August 31, 2026",
+          "de": "Historischer ZS24-Verlauf mit Messpunkten Juni 2023 und 31. August 2026"
+        },
+        "width": 1584,
+        "height": 1164,
+        "preview": "/assets/media/optimized/milestone-sistrix-zs24-960.webp"
+      }
+    ]
+  }
+]

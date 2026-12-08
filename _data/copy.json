@@ -307,7 +307,7 @@
     "b2b_title": "Make net-price information clear for B2B customers",
     "b2b_text": "I traced a misleading VAT label to customer-context handling in the planning tools. The corrected label was tested with a B2B login and published on December 7. The change concerns price communication; checkout tax calculation was already correct.",
     "ddz_search_title": "A broader search footprint",
-    "ddz_search_text": "The December 3 SISTRIX snapshot records 112 worldwide keywords, including 106 in Germany, and a Visibility Index of 0.0004. Products and guides both contribute. These are external visibility indicators, not measured orders or evidence of an isolated redesign effect.",
+    "ddz_search_text": "The December 8 SISTRIX snapshot records 112 worldwide keywords, including 106 in Germany, and a German Visibility Index of 0.0130. The dated history below preserves earlier figures. Products and guides both contribute; these indicators are not sales or proof of an isolated redesign effect.",
     "openai_channel_kicker": "DDZ · OpenAI Ads · test closed November 26, 2026",
     "analytics_method": "Business question → source comparison → interpretation → decision",
     "analytics_method_text": "I use GA4, Shopify, Google Ads and developing BigQuery/SQL reporting to investigate customer journeys and campaign performance. I distinguish actual orders from captured events and attribution. On November 14, the Google Ads budget was reduced for seasonal budget control; the OpenAI Ads test ended on November 26. Neither decision establishes a measured performance improvement. The figures below remain a dated example from September 29–October 5.",
@@ -322,7 +322,17 @@
     "specialization_date": "Completed December 4, 2026",
     "specialization_provider": "Specialization certificate · Coursera · 5 courses",
     "specialization_text": "Completed AI Marketing Analytics, including Advanced Optimization & Experimental Design. Course practice covered data validation, SQL, dashboards, attribution, A/B-test design and forecasting. These learning projects are distinct from my professional delivery.",
-    "specialization_link": "View specialization certificate ↗"
+    "specialization_link": "View specialization certificate ↗",
+    "search_snapshot": "Snapshot date",
+    "search_select": "Choose a dated snapshot",
+    "search_newer": "Newer snapshot",
+    "search_older": "Older snapshot",
+    "search_si": "Visibility Index, Germany",
+    "search_worldwide": "Keywords worldwide",
+    "search_germany": "Keywords in Germany",
+    "search_image": "View screenshot",
+    "search_source": "Source: supplied SISTRIX snapshots and dated project records. Estimates and citations do not establish traffic, sales or causal impact.",
+    "search_cadence": "Dated history, updated with new monthly snapshots."
   },
   "de": {
     "skip_to_content": "Zum Inhalt springen",
@@ -632,7 +642,7 @@
     "b2b_title": "Nettopreise für B2B-Kunden eindeutig kennzeichnen",
     "b2b_text": "Einen missverständlichen Mehrwertsteuer-Hinweis führte ich auf die Kundenkontext-Erkennung in den Planungstools zurück. Der korrigierte Hinweis wurde mit B2B-Login getestet und am 7. Dezember veröffentlicht. Die Änderung betrifft die Preiskommunikation; die Steuerberechnung im Checkout war bereits korrekt.",
     "ddz_search_title": "Breiter in der Suche sichtbar",
-    "ddz_search_text": "Der SISTRIX-Snapshot vom 3. Dezember weist 112 Keywords weltweit, davon 106 in Deutschland, und einen Sichtbarkeitsindex von 0,0004 aus. Produkte und Ratgeber tragen dazu bei. Das sind externe Sichtbarkeitssignale, keine gemessenen Bestellungen und kein isolierter Wirkungsnachweis des Redesigns.",
+    "ddz_search_text": "Der SISTRIX-Snapshot vom 8. Dezember weist 112 Keywords weltweit, davon 106 in Deutschland, und einen deutschen Sichtbarkeitsindex von 0,0130 aus. Der datierte Verlauf weiter unten bewahrt frühere Werte. Produkte und Ratgeber tragen dazu bei; diese Signale sind keine Verkäufe und kein isolierter Wirkungsnachweis des Redesigns.",
     "openai_channel_kicker": "DDZ · OpenAI Ads · Test am 26. November 2026 beendet",
     "analytics_method": "Geschäftsfrage → Quellenvergleich → Einordnung → Entscheidung",
     "analytics_method_text": "Mit GA4, Shopify, Google Ads und dem weiterentwickelten BigQuery-/SQL-Reporting untersuche ich Kaufwege und Kampagnenleistung. Tatsächliche Bestellungen, erfasste Ereignisse und Attribution halte ich auseinander. Am 14. November wurde das Google-Ads-Budget zur saisonalen Ausgabensteuerung reduziert; der OpenAI-Ads-Test endete am 26. November. Daraus wird keine gemessene Leistungssteigerung abgeleitet. Die folgenden Zahlen bleiben ein datiertes Beispiel vom 29. September bis 5. Oktober.",
@@ -647,6 +657,16 @@
     "specialization_date": "Abgeschlossen am 4. Dezember 2026",
     "specialization_provider": "Spezialisierungszertifikat · Coursera · 5 Kurse",
     "specialization_text": "AI Marketing Analytics einschließlich Advanced Optimization & Experimental Design abgeschlossen. Die Kursübungen umfassten Datenvalidierung, SQL, Dashboards, Attribution, A/B-Testdesign und Forecasting. Diese Lernprojekte sind von meiner beruflichen Umsetzung getrennt.",
-    "specialization_link": "Spezialisierungszertifikat ansehen ↗"
+    "specialization_link": "Spezialisierungszertifikat ansehen ↗",
+    "search_snapshot": "Stand vom",
+    "search_select": "Datierten Stand auswählen",
+    "search_newer": "Neuerer Stand",
+    "search_older": "Älterer Stand",
+    "search_si": "Sichtbarkeitsindex Deutschland",
+    "search_worldwide": "Keywords weltweit",
+    "search_germany": "Keywords Deutschland",
+    "search_image": "Screenshot ansehen",
+    "search_source": "Quelle: bereitgestellte SISTRIX-Snapshots und datierte Projektunterlagen. Schätzungen und Zitationen belegen weder gemessenen Traffic noch Verkäufe oder eine isolierte Ursache.",
+    "search_cadence": "Datierter Verlauf, ergänzt um neue Monatsstände."
   }
 }

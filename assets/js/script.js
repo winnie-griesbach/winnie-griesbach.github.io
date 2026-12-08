@@ -256,3 +256,32 @@ $('.slider-shell').addEventListener('focusout', () => setTimeout(startSlider, 0)
 document.addEventListener('visibilitychange', startSlider);
 reducedMotion.addEventListener('change', (e) => { paused=e.matches; updatePause(); startSlider(); });
 updatePause(); startSlider();
+
+/* Independent, manual histories. Without JavaScript every dated entry remains readable. */
+$$('[data-search-history]').forEach((history) => {
+  const entries = [...history.querySelectorAll('[data-history-slide]')];
+  const controls = history.querySelector('.search-history-controls');
+  const select = history.querySelector('[data-history-select]');
+  const newer = history.querySelector('[data-history-prev]');
+  const older = history.querySelector('[data-history-next]');
+  const position = history.querySelector('[data-history-position]');
+  let index = 0;
+  function show(nextIndex) {
+    index = Math.max(0, Math.min(entries.length - 1, nextIndex));
+    entries.forEach((entry, i) => { entry.hidden = i !== index; });
+    select.value = String(index);
+    newer.disabled = index === 0;
+    older.disabled = index === entries.length - 1;
+    position.textContent = `${index + 1} / ${entries.length}`;
+  }
+  newer.addEventListener('click', () => show(index - 1));
+  older.addEventListener('click', () => show(index + 1));
+  select.addEventListener('change', () => show(Number(select.value)));
+  history.addEventListener('keydown', (event) => {
+    if(event.target === select) return;
+    if(event.key === 'ArrowLeft') { event.preventDefault(); show(index - 1); }
+    if(event.key === 'ArrowRight') { event.preventDefault(); show(index + 1); }
+  });
+  show(0);
+  controls.hidden = entries.length < 2;
+});

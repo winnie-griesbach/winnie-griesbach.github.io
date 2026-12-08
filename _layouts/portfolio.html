@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Baskerville:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/styles.css?v=35df82f8c87c">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=e14b4b22cb29">
 </head>
 <body>
 <a class="skip-link" href="#main">{{ copy.skip_to_content }}</a>
@@ -444,19 +444,7 @@
     </article>
 
 
-    <article class="milestone-card reveal">
-      <a class="milestone-image" href="/assets/media/milestone-sistrix-ddz-2026-09-24.png" target="_blank" rel="noopener" aria-label="{{ copy.ddz_sistrix_image_label | escape }}">
-        <img src="/assets/media/optimized/milestone-sistrix-ddz-2026-09-24-480.webp" srcset="/assets/media/optimized/milestone-sistrix-ddz-2026-09-24-480.webp 480w, /assets/media/optimized/milestone-sistrix-ddz-2026-09-24-960.webp 960w, /assets/media/optimized/milestone-sistrix-ddz-2026-09-24-1600.webp 1600w" sizes="(max-width: 850px) calc(100vw - 80px), 640px" alt="{{ copy.ddz_sistrix_image_label | escape }}" width="2048" height="1798" loading="lazy" decoding="async">
-      </a>
-      <div class="milestone-content">
-        <p class="milestone-label">{{ copy.ddz_sistrix_date }}</p>
-        <p class="milestone-number">65 <span>{{ copy.ddz_sistrix_keywords }}</span></p>
-        <h3>{{ copy.ddz_sistrix_title }}</h3>
-        <p>{{ copy.ddz_sistrix_text }}</p>
-        <p>{{ copy.ddz_sistrix_limits }}</p>
-        <p class="milestone-source">{{ copy.ddz_sistrix_source }}</p>
-      </div>
-    </article>
+
 
     <article class="milestone-card reveal">
       <div class="milestone-content">
@@ -474,42 +462,47 @@
     </article>
 
 
-    <article class="milestone-card reveal">
 
-      <a
-        class="milestone-image"
-        href="/assets/media/milestone-sistrix-zs24.png"
-        target="_blank"
-        rel="noopener"
-      >
-        <img
-          src="/assets/media/optimized/milestone-sistrix-zs24-480.webp" srcset="/assets/media/optimized/milestone-sistrix-zs24-480.webp 480w, /assets/media/optimized/milestone-sistrix-zs24-960.webp 960w, /assets/media/optimized/milestone-sistrix-zs24-1584.webp 1584w" sizes="(max-width: 850px) calc(100vw - 80px), 640px"
-          alt="{{ copy.accessible_25 | escape }}"
-         width="1584" height="1164" loading="lazy" decoding="async">
-      </a>
 
+
+    {% for history in site.data.search_history %}
+    <article class="milestone-card search-history reveal" id="search-history-{{ history.id }}" data-search-history aria-labelledby="search-title-{{ history.id }}">
       <div class="milestone-content">
-        <p class="milestone-label">SEO · SISTRIX</p>
-
-        <p class="milestone-number">
-          {{ copy.1_7 }} <span>→</span> {{ copy.3_5 }}
-        </p>
-
-        <h3>{{ copy.organic_visibility_growth }}</h3>
-
-        <p>
-          {{ copy.the_sistrix_visibility_index_increased_from }}
-          <strong>{{ copy.1_743 }}</strong> {{ copy.at_the_start_of_my_seo_optimization_work_to_a_documente }} <strong>{{ copy.3_491 }}</strong> {{ copy.on_august_31_2026 }}
-        </p>
-
-        <p class="milestone-source">
-          {{ copy.source_sistrix_zaehlerschrank24_de }}
-        </p>
-        <p>{{ copy.zs_visibility_update }}</p>
+        <p class="milestone-label">SISTRIX · {{ history.domain }}</p>
+        <h3 id="search-title-{{ history.id }}">{{ history.title[page.lang] }}</h3>
+        <p class="search-cadence">{{ copy.search_cadence }}</p>
+        <div class="search-history-controls" hidden>
+          <button type="button" class="button button-ghost" data-history-prev>{{ copy.search_newer }}</button>
+          <label for="search-date-{{ history.id }}" class="visually-hidden">{{ copy.search_select }}</label>
+          <select id="search-date-{{ history.id }}" data-history-select>
+            {% for snapshot in history.snapshots %}<option value="{{ forloop.index0 }}">{{ snapshot.date }}</option>{% endfor %}
+          </select>
+          <button type="button" class="button button-ghost" data-history-next>{{ copy.search_older }}</button>
+          <span data-history-position role="status" aria-live="polite" aria-atomic="true"></span>
+        </div>
+        <div class="search-history-slides">
+          {% for snapshot in history.snapshots %}
+          <section class="search-history-slide" data-history-slide aria-label="{{ copy.search_snapshot | escape }} {{ snapshot.date }}">
+            <p class="search-date">{{ copy.search_snapshot }} <time datetime="{{ snapshot.date }}">{{ snapshot.date }}</time></p>
+            <dl class="search-metrics">
+              <div><dt>{{ copy.search_si }}</dt><dd>{{ snapshot.index[page.lang] }}</dd></div>
+              {% if snapshot.worldwide %}<div><dt>{{ copy.search_worldwide }}</dt><dd>{{ snapshot.worldwide[page.lang] }}</dd></div>{% endif %}
+              {% if snapshot.germany %}<div><dt>{{ copy.search_germany }}</dt><dd>{{ snapshot.germany[page.lang] }}</dd></div>{% endif %}
+            </dl>
+            {% if snapshot.image %}
+            <a class="search-screenshot" href="{{ snapshot.image }}" target="_blank" rel="noopener" aria-label="{{ snapshot.image_alt[page.lang] | escape }}">
+              <img src="{{ snapshot.preview }}" alt="{{ snapshot.image_alt[page.lang] | escape }}" width="{{ snapshot.width }}" height="{{ snapshot.height }}" loading="lazy" decoding="async">
+              <span>{{ copy.search_image }}</span>
+            </a>
+            {% endif %}
+            <p>{{ snapshot.note[page.lang] }}</p>
+          </section>
+          {% endfor %}
+        </div>
+        <p class="milestone-source">{{ copy.search_source }}</p>
       </div>
-
     </article>
-
+    {% endfor %}
 
     <article class="milestone-card reveal">
 
@@ -810,6 +803,6 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Winnie Griesbach","url":{{ page.url | absolute_url | jsonify }},"sameAs":["https://www.linkedin.com/in/winnie-griesbach"],"jobTitle":"E-Commerce and SEO Specialist","knowsAbout":["E-Commerce","Customer Journey","UX","SEO","GEO / AEO","Analytics","Google Ads","Shopify Basic","Liquid","HTML","CSS","JSON"],"description":{{ page.description | jsonify }}}
 </script>
-<script src="/assets/js/script.js?v=453c02fd3ac4" defer></script>
+<script src="/assets/js/script.js?v=0f181c6f6da4" defer></script>
 </body>
 </html>

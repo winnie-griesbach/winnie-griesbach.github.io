@@ -1,0 +1,15 @@
+{% assign content = include.item %}
+<div class="update-meta"><span>{{ content.category[page.lang] | escape }}</span><time datetime="{{ content.date }}">{{ content.date | date: '%d.%m.%Y' }}</time></div>
+<h2 class="update-title" id="update-title-{{ content.id }}">{{ content.title[page.lang] | escape }}</h2>
+<p class="update-lede">{{ content.summary[page.lang] | escape }}</p>
+{% if content.image %}<figure class="update-figure"><img src="{{ content.image }}" alt="{{ content.alt[page.lang] | escape }}" width="{{ content.image_width | default: 1200 }}" height="{{ content.image_height | default: 1200 }}" loading="lazy"></figure>{% endif %}
+{% if content.pdf %}<p><a class="button button-ghost" href="{{ content.pdf }}">{% if page.lang == 'de' %}Originalgrafik als PDF öffnen{% else %}Open original graphic as PDF{% endif %}</a></p>{% endif %}
+<div class="update-metrics">
+{% for metric in content.metrics %}<div><strong>{% if page.lang == 'de' and metric.value_de %}{{ metric.value_de }}{% else %}{{ metric.value }}{% endif %}</strong><span>{{ metric.label[page.lang] | escape }}</span></div>{% endfor %}
+</div>
+{% if content.table %}
+<div class="update-table-wrap" role="region" aria-label="{{ content.title[page.lang] | escape }}" tabindex="0"><table class="update-table"><thead><tr>{% for cell in content.table.headers[page.lang] %}<th scope="col">{{ cell | escape }}</th>{% endfor %}</tr></thead><tbody>{% for row in content.table.rows[page.lang] %}<tr>{% for cell in row %}{% if forloop.first %}<th scope="row">{{ cell | escape }}</th>{% else %}<td>{{ cell | escape }}</td>{% endif %}{% endfor %}</tr>{% endfor %}</tbody></table></div>
+{% endif %}
+{% for block in content.sections %}<section class="update-text-block"><h3>{{ block.heading[page.lang] | escape }}</h3><p>{{ block.text[page.lang] | escape }}</p></section>{% endfor %}
+<aside class="update-source"><h3>{{ updates_ui.source }}</h3><p>{{ content.source[page.lang] | escape }}</p></aside>
+<a class="button button-ghost" href="/{{ page.lang }}{{ content.link }}">{{ updates_ui.more }}</a>

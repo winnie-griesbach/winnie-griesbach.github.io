@@ -1,0 +1,289 @@
+[
+  {
+    "id": "ddz-configurator-impact",
+    "date": "2026-12-10",
+    "kind": "commerce",
+    "category": {
+      "en": "DDZ · UX & commerce",
+      "de": "DDZ · UX & E-Commerce"
+    },
+    "title": {
+      "en": "Planning tools that help people buy",
+      "de": "Planungstools, die beim Kaufen helfen"
+    },
+    "summary": {
+      "en": "About one in five paid online orders contained configurator items. These orders had a 36% higher average order value and represented 24% of online revenue.",
+      "de": "Etwa jede fünfte bezahlte Onlinebestellung enthielt Konfiguratorartikel. Diese Bestellungen hatten einen um 36 % höheren durchschnittlichen Bestellwert und machten 24 % des Onlineumsatzes aus."
+    },
+    "image": "/assets/media/updates/ddz-configurator-impact.svg",
+    "alt": {
+      "en": "DDZ configurator results: 36% higher average order value, 24% of online revenue and about one in five paid online orders.",
+      "de": "DDZ-Konfiguratorergebnisse: 36 % höherer durchschnittlicher Bestellwert, 24 % des Onlineumsatzes und etwa jede fünfte bezahlte Onlinebestellung."
+    },
+    "metrics": [
+      {
+        "value": "+36%",
+        "value_de": "+36 %",
+        "label": {
+          "en": "average order value",
+          "de": "durchschnittlicher Bestellwert"
+        }
+      },
+      {
+        "value": "24%",
+        "value_de": "24 %",
+        "label": {
+          "en": "of online revenue from orders with a configurator item",
+          "de": "des Onlineumsatzes aus Bestellungen mit Konfiguratorartikel"
+        }
+      },
+      {
+        "value": "≈ 1 in 5",
+        "value_de": "≈ jede 5.",
+        "label": {
+          "en": "paid online orders",
+          "de": "bezahlte Onlinebestellung"
+        }
+      }
+    ],
+    "sections": [
+      {
+        "heading": {
+          "en": "What I built",
+          "de": "Was ich umgesetzt habe"
+        },
+        "text": {
+          "en": "I developed the fence and privacy screen configurators and the Price Check: from the customer problem and UX concept to AI-assisted implementation, QA and order-source tracking. The tools support price orientation, project planning and selecting matching components.",
+          "de": "Ich habe den Zaun- und den Sichtschutzkonfigurator sowie den Preischeck entwickelt: vom Kundenproblem und UX-Konzept über die KI-gestützte Umsetzung bis zur Qualitätssicherung und Kennzeichnung der Bestellquelle. Die Tools unterstützen Preisorientierung, Projektplanung und die Auswahl passender Komponenten."
+        }
+      },
+      {
+        "heading": {
+          "en": "What the orders show",
+          "de": "Was die Bestellungen zeigen"
+        },
+        "text": {
+          "en": "Orders containing at least one configurator item represented 24% of paid online revenue after refunds. Their average order value was about 36% higher than that of the other online orders. About one in five orders contained configurator items. The whole order is counted if at least one configurator item is present. This is an observed difference between groups, not proof that the tools caused an uplift.",
+          "de": "Bestellungen mit mindestens einem Konfiguratorartikel machten 24 % des bezahlten Onlineumsatzes nach Erstattungen aus. Ihr durchschnittlicher Bestellwert lag rund 36 % über dem der übrigen Onlinebestellungen. Etwa jede fünfte Bestellung enthielt Konfiguratorartikel. Enthält eine Bestellung mindestens einen Konfiguratorartikel, wird die gesamte Bestellung gezählt. Der beobachtete Gruppenunterschied belegt keine ursächliche Steigerung durch die Tools."
+        }
+      },
+      {
+        "heading": {
+          "en": "What I want to check next",
+          "de": "Was ich weiter prüfen möchte"
+        },
+        "text": {
+          "en": "The sample is small. I want to review the pattern again in spring 2027, with more orders and a consistent definition of configurator attribution.",
+          "de": "Die Stichprobe ist klein. Ich möchte das Muster im Frühjahr 2027 mit mehr Bestellungen und einer einheitlichen Definition der Konfiguratorzuordnung erneut prüfen."
+        }
+      }
+    ],
+    "source": {
+      "en": "Shopify orders, 4 September–9 December 2026. Paid online orders after refunds; tests and cancellations excluded. Comparison checked in Shopify and BigQuery according to the supplied analysis. Rounded relative figures; small observational sample.",
+      "de": "Shopify-Bestellungen, 4. September–9. Dezember 2026. Bezahlte Onlinebestellungen nach Erstattungen; Tests und Stornierungen ausgeschlossen. Laut bereitgestellter Auswertung in Shopify und BigQuery abgeglichen. Gerundete relative Angaben; kleine Beobachtungsstichprobe."
+    },
+    "link": "/#case-study",
+    "image_width": 1200,
+    "image_height": 1200
+  },
+  {
+    "id": "zs24-november-2026",
+    "date": "2026-12-08",
+    "kind": "search",
+    "category": {
+      "en": "ZS24 · Monthly search review",
+      "de": "ZS24 · Monatliche SEO-Auswertung"
+    },
+    "title": {
+      "en": "Fewer clicks. A closer look at where.",
+      "de": "Weniger Klicks. Ein genauer Blick auf das Wo."
+    },
+    "summary": {
+      "en": "November brought 124,574 Google clicks. The decline is concentrated in two information pages, while the homepage and the main Zählerschrank category gained clicks year over year.",
+      "de": "November brachte 124.574 Google-Klicks. Der Rückgang konzentriert sich auf zwei Informationsseiten, während Startseite und die Kategorie Zählerschrank im Vorjahresvergleich Klicks gewinnen."
+    },
+    "metrics": [
+      {
+        "value": "124,574",
+        "value_de": "124.574",
+        "label": {
+          "en": "Google clicks in November",
+          "de": "Google-Klicks im November"
+        }
+      },
+      {
+        "value": "−13.0%",
+        "value_de": "−13,0 %",
+        "label": {
+          "en": "clicks year over year",
+          "de": "Klicks zum Vorjahr"
+        }
+      },
+      {
+        "value": "−11.8%",
+        "value_de": "−11,8 %",
+        "label": {
+          "en": "clicks vs. October",
+          "de": "Klicks zum Oktober"
+        }
+      }
+    ],
+    "table": {
+      "headers": {
+        "en": [
+          "Metric",
+          "Oct 2026",
+          "Nov 2026",
+          "Nov 2025"
+        ],
+        "de": [
+          "Kennzahl",
+          "Okt. 2026",
+          "Nov. 2026",
+          "Nov. 2025"
+        ]
+      },
+      "rows": {
+        "en": [
+          [
+            "Clicks",
+            "141,166",
+            "124,574",
+            "143,197"
+          ],
+          [
+            "Impressions",
+            "5,183,031",
+            "5,220,027",
+            "5,583,993"
+          ],
+          [
+            "CTR",
+            "2.72%",
+            "2.39%",
+            "2.56%"
+          ]
+        ],
+        "de": [
+          [
+            "Klicks",
+            "141.166",
+            "124.574",
+            "143.197"
+          ],
+          [
+            "Impressionen",
+            "5.183.031",
+            "5.220.027",
+            "5.583.993"
+          ],
+          [
+            "Klickrate",
+            "2,72 %",
+            "2,39 %",
+            "2,56 %"
+          ]
+        ]
+      }
+    },
+    "sections": [
+      {
+        "heading": {
+          "en": "Where the decline is concentrated",
+          "de": "Wo sich der Rückgang konzentriert"
+        },
+        "text": {
+          "en": "The calculations page lost 9,725 clicks and the current-carrying-capacity table lost 7,083 clicks compared with November 2025. Together these losses equal about 90% of the net sitewide click decline. Other pages partly offset the losses.",
+          "de": "Die Berechnungsseite verlor gegenüber November 2025 9.725 Klicks, die Strombelastbarkeitstabelle 7.083. Zusammen entsprechen diese Verluste rund 90 % des Netto-Klickrückgangs der Website. Andere Seiten gleichen die Verluste teilweise aus."
+        }
+      },
+      {
+        "heading": {
+          "en": "A different pattern on commercial pages",
+          "de": "Ein anderes Bild auf kommerziellen Seiten"
+        },
+        "text": {
+          "en": "Homepage clicks rose 8.1% and clicks to the main Zählerschrank category rose 51.9% year over year. That does not establish a revenue increase. It gives me a reason to separate information traffic from product and category traffic in the next analysis.",
+          "de": "Die Startseite gewann zum Vorjahr 8,1 % Klicks, die Kategorie Zählerschrank 51,9 %. Das belegt keinen Umsatzanstieg. Es ist ein Anlass, Informationszugriffe und Zugriffe auf Produkt- und Kategorieseiten in der nächsten Analyse getrennt zu betrachten."
+        }
+      },
+      {
+        "heading": {
+          "en": "Next step",
+          "de": "Nächster Schritt"
+        },
+        "text": {
+          "en": "Add GA4 organic-session, purchase and revenue data after checking tracking consistency. The exports alone do not identify the cause of the click decline. November has one day less than October; clicks per day fell 8.8%.",
+          "de": "Nach Prüfung der Tracking-Vergleichbarkeit ergänze ich organische Sitzungen, Käufe und Umsatz aus GA4. Die Exporte allein zeigen die Ursache des Klickrückgangs nicht. November hat einen Tag weniger als Oktober; pro Tag sanken die Klicks um 8,8 %."
+        }
+      }
+    ],
+    "source": {
+      "en": "Google Search Console, Web search; 1–30 November 2026 compared with October 2026 and November 2025. Site totals calculated from the device breakdown in the supplied exports.",
+      "de": "Google Search Console, Websuche; 1.–30. November 2026 im Vergleich zu Oktober 2026 und November 2025. Gesamtsummen aus der Geräteaufteilung der bereitgestellten Exporte."
+    },
+    "link": "/#zs24-case"
+  },
+  {
+    "id": "zs24-visibility-december-2026",
+    "date": "2026-12-08",
+    "kind": "visibility",
+    "category": {
+      "en": "ZS24 · Visibility snapshot",
+      "de": "ZS24 · Sichtbarkeitsstand"
+    },
+    "title": {
+      "en": "Keeping a dated record of search visibility",
+      "de": "Suchsichtbarkeit mit Datum dokumentieren"
+    },
+    "summary": {
+      "en": "A December snapshot records a SISTRIX visibility index of 3.096. The long-term chart shows growth and a recent decline; both belong in the record.",
+      "de": "Der Dezemberstand dokumentiert einen SISTRIX-Sichtbarkeitsindex von 3,096. Die langfristige Kurve zeigt Wachstum und einen aktuellen Rückgang; beides gehört zur Dokumentation."
+    },
+    "metrics": [
+      {
+        "value": "3.096",
+        "value_de": "3,096",
+        "label": {
+          "en": "visibility index",
+          "de": "Sichtbarkeitsindex"
+        }
+      },
+      {
+        "value": "29,545",
+        "value_de": "29.545",
+        "label": {
+          "en": "keywords in Germany",
+          "de": "Keywords in Deutschland"
+        }
+      }
+    ],
+    "sections": [
+      {
+        "heading": {
+          "en": "Why I keep these snapshots",
+          "de": "Warum ich diese Stände festhalte"
+        },
+        "text": {
+          "en": "Dated snapshots make development easier to follow without replacing the earlier evidence. The chart marks a visibility index of 1.743 at the start of the documented SEO phase in June 2023; the latest overview shows 3.096. The recent downward movement remains visible too.",
+          "de": "Datierte Stände machen die Entwicklung nachvollziehbar, ohne frühere Nachweise zu ersetzen. Die Kurve markiert zum Beginn der dokumentierten SEO-Phase im Juni 2023 einen Index von 1,743; die aktuelle Übersicht zeigt 3,096. Auch der jüngste Rückgang bleibt sichtbar."
+        }
+      },
+      {
+        "heading": {
+          "en": "Keeping measurement sources separate",
+          "de": "Messquellen auseinanderhalten"
+        },
+        "text": {
+          "en": "SISTRIX is external visibility evidence. Its traffic figures are estimates, not measured visits. I use Search Console for Google clicks and impressions, and commerce data for orders and revenue.",
+          "de": "SISTRIX ist ein externer Sichtbarkeitsnachweis. Seine Trafficzahlen sind Schätzungen, keine gemessenen Besuche. Für Google-Klicks und Impressionen nutze ich die Search Console, für Bestellungen und Umsatz die Shopdaten."
+        }
+      }
+    ],
+    "source": {
+      "en": "SISTRIX screenshot, 8 December 2026. Visibility is not a measure of sales or a causal attribution to individual changes.",
+      "de": "SISTRIX-Screenshot vom 8. Dezember 2026. Sichtbarkeit misst keinen Umsatz und belegt keine ursächliche Wirkung einzelner Änderungen."
+    },
+    "link": "/#milestones"
+  }
+]

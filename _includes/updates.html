@@ -1,0 +1,22 @@
+{% assign updates_ui = site.data.updates_ui[page.lang] %}
+{% assign updates = site.data.updates | sort: 'date' | reverse %}
+<section id="updates" class="section-shell section-space-sm updates-section" aria-labelledby="updates-heading">
+  <div class="updates-heading"><div class="section-heading compact"><p class="eyebrow">{{ updates_ui.eyebrow }}</p><h2 id="updates-heading">{{ updates_ui.title }}</h2></div><a class="button button-ghost" href="/{{ page.lang }}/updates/">{{ updates_ui.archive }}</a></div>
+  <p class="updates-intro">{{ updates_ui.intro }}</p>
+  <div class="updates-grid">
+  {% for item in updates limit:3 %}
+    <a class="update-card" href="/{{ page.lang }}/updates/#{{ item.id }}" data-open-update="{{ item.id }}">
+      <div class="update-card-visual update-visual-{{ item.kind }}" aria-hidden="true">
+      {% if item.image %}<img src="{{ item.image }}" alt="" width="1200" height="1200" loading="lazy">{% else %}{% assign metric = item.metrics.first %}<span class="update-visual-label">{{ item.category[page.lang] | escape }}</span><strong>{% if page.lang == 'de' and metric.value_de %}{{ metric.value_de }}{% else %}{{ metric.value }}{% endif %}</strong><span>{{ metric.label[page.lang] | escape }}</span><div class="update-visual-lines"><i></i><i></i><i></i><i></i><i></i></div>{% endif %}
+      </div>
+      <div class="update-card-copy"><div class="update-meta"><span>{{ item.category[page.lang] | escape }}</span><time datetime="{{ item.date }}">{{ item.date | date: '%d.%m.%Y' }}</time></div><h3>{{ item.title[page.lang] | escape }}</h3><p>{{ item.summary[page.lang] | escape }}</p><span class="update-read">{{ updates_ui.read }}</span></div>
+    </a>
+  {% endfor %}
+  </div>
+</section>
+<dialog class="update-dialog" id="update-dialog" aria-labelledby="update-dialog-title">
+  <div class="update-dialog-toolbar"><span id="update-dialog-position" role="status" aria-live="polite"></span><button type="button" class="update-close" data-close-update aria-label="{{ updates_ui.close }}">×</button></div>
+  <div class="update-dialog-scroll"><article id="update-dialog-content"></article></div>
+  <nav class="update-dialog-nav" aria-label="{{ updates_ui.archive }}"><button type="button" data-update-prev><span aria-hidden="true">‹</span> {{ updates_ui.previous }}</button><a id="update-permalink" href="/{{ page.lang }}/updates/">{{ updates_ui.permalink }}</a><button type="button" data-update-next>{{ updates_ui.next }} <span aria-hidden="true">›</span></button></nav>
+</dialog>
+{% for item in updates %}<template data-update-template="{{ item.id }}">{% include update-body.html item=item %}</template>{% endfor %}

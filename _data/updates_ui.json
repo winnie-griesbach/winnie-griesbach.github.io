@@ -1,0 +1,38 @@
+{
+  "en": {
+    "title": "Updates & insights",
+    "eyebrow": "From my work",
+    "intro": "Recent projects, results and decisions from my work.",
+    "latest": "Latest update",
+    "read": "Read update",
+    "archive": "All updates",
+    "back": "Back to portfolio",
+    "close": "Close update",
+    "previous": "Previous update",
+    "next": "Next update",
+    "position": "of",
+    "permalink": "Open as a page",
+    "source": "Source & context",
+    "more": "Explore the case",
+    "published": "Published",
+    "archiveIntro": "An ongoing record of my work in commerce, search and customer experience."
+  },
+  "de": {
+    "title": "Updates & Einblicke",
+    "eyebrow": "Aus meiner Arbeit",
+    "intro": "Aktuelle Projekte, Ergebnisse und Entscheidungen aus meiner Arbeit.",
+    "latest": "Neues Update",
+    "read": "Beitrag lesen",
+    "archive": "Alle Beiträge",
+    "back": "Zurück zum Portfolio",
+    "close": "Beitrag schließen",
+    "previous": "Vorheriger Beitrag",
+    "next": "Nächster Beitrag",
+    "position": "von",
+    "permalink": "Als Seite öffnen",
+    "source": "Quelle & Einordnung",
+    "more": "Zum Projekt",
+    "published": "Veröffentlicht",
+    "archiveIntro": "Fortlaufende Einblicke in meine Arbeit an E-Commerce, Suche und Kundenerlebnis."
+  }
+}

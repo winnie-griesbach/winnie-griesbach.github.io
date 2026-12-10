@@ -20,6 +20,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Baskerville:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/styles.css?v=e14b4b22cb29">
+  <link rel="stylesheet" href="/assets/css/updates.css?v=20261210">
 </head>
 <body>
 <a class="skip-link" href="#main">{{ copy.skip_to_content }}</a>
@@ -45,6 +46,9 @@
     </div>
   </div>
 </header>
+{% assign updates_ui = site.data.updates_ui[page.lang] %}
+{% assign latest_update = site.data.updates | sort: 'date' | last %}
+<aside class="news-strip" aria-label="{{ updates_ui.latest }}"><div class="section-shell news-strip-inner"><span class="news-strip-label">{{ updates_ui.latest }}</span><a class="news-strip-link" href="/{{ page.lang }}/updates/#{{ latest_update.id }}" data-open-update="{{ latest_update.id }}"><span>{{ latest_update.title[page.lang] | escape }}</span><time datetime="{{ latest_update.date }}">{{ latest_update.date | date: '%d.%m.%Y' }}</time></a></div></aside>
 
 <main id="main">
   <section class="hero section-shell">
@@ -103,6 +107,8 @@
       <strong>{{ copy.follow_one_connected_journey_from_research_to_cart_conf }}</strong>
     </a>
   </section>
+
+  {% include updates.html %}
 
   <section id="selected-work" class="section-shell section-space-sm">
     <div class="section-heading compact reveal"><p class="eyebrow">{{ copy.selected_work }}</p><h2>{{ copy.selected_work_title }}</h2></div>
@@ -804,5 +810,6 @@
 {"@context":"https://schema.org","@type":"Person","name":"Winnie Griesbach","url":{{ page.url | absolute_url | jsonify }},"sameAs":["https://www.linkedin.com/in/winnie-griesbach"],"jobTitle":"E-Commerce and SEO Specialist","knowsAbout":["E-Commerce","Customer Journey","UX","SEO","GEO / AEO","Analytics","Google Ads","Shopify Basic","Liquid","HTML","CSS","JSON"],"description":{{ page.description | jsonify }}}
 </script>
 <script src="/assets/js/script.js?v=0f181c6f6da4" defer></script>
+<script src="/assets/js/updates.js?v=20261210" defer></script>
 </body>
 </html>

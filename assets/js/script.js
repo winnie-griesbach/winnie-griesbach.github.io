@@ -1,5 +1,5 @@
 
-const state = { area:'All', system:'All', query:'', limit:7, data:[] };
+const state = { area:'All', system:'All', query:'', limit:18, data:[] };
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => [...document.querySelectorAll(s)];
 const isGerman = document.documentElement.lang === 'de';
@@ -60,7 +60,7 @@ function badges(record){
 function render(){
   const items = filtered();
   const visible = items.slice(0,state.limit);
-  $('#evidence-count').textContent = isGerman ? `${items.length} passende Arbeitsnachweise` : `${items.length} matching work ${items.length === 1 ? 'story' : 'stories'}`;
+  $('#evidence-count').textContent = isGerman ? `${Math.min(items.length,state.limit)} von ${items.length} Arbeitsnachweisen` : `Showing ${Math.min(items.length,state.limit)} of ${items.length} work stories`;
   $('#evidence-body').innerHTML = visible.map((r) => `
     <tr>
       <td>${escapeHtml(r.milestone)}<div>${badges(r)}</div></td>
@@ -96,7 +96,7 @@ function setActive(selector, button){
 }
 
 function resetFilters(){
-  state.area='All'; state.system='All'; state.query=''; state.limit=7;
+  state.area='All'; state.system='All'; state.query=''; state.limit=18;
   const areaAll = $('#area-filters [data-filter="All"]');
   const systemAll = $('#system-filters [data-system="All"]');
   if(areaAll) setActive('#area-filters .filter', areaAll);
@@ -123,26 +123,26 @@ fetch(isGerman ? '/assets/data/work-evidence-de.json' : '/assets/data/work-evide
 
 $$('#area-filters .filter').forEach((btn) => btn.addEventListener('click', () => {
   state.area = btn.dataset.filter;
-  state.limit = 10;
+  state.limit = 18;
   setActive('#area-filters .filter', btn);
   render();
 }));
 
 $$('#system-filters .system-chip').forEach((btn) => btn.addEventListener('click', () => {
   state.system = btn.dataset.system;
-  state.limit = 10;
+  state.limit = 18;
   setActive('#system-filters .system-chip', btn);
   render();
 }));
 
 $('#evidence-search').addEventListener('input', (e) => {
   state.query = e.target.value.trim().toLowerCase();
-  state.limit = 10;
+  state.limit = 18;
   render();
 });
 
 $('#reset-filters').addEventListener('click', resetFilters);
-$('#load-more').addEventListener('click', () => { state.limit += 7; render(); });
+$('#load-more').addEventListener('click', () => { state.limit += 12; render(); });
 
 document.querySelectorAll('[data-jump-filter]').forEach((link) => {
   link.addEventListener('click', () => {

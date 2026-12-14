@@ -1,0 +1,21 @@
+# Winnie Griesbach
+
+> E-commerce, SEO and CRO specialist based in Germany. Hands-on work across customer journeys, guided selling, search, analytics and implementation.
+
+## Portfolio
+- [English portfolio](https://winnie-griesbach.github.io/en/): Full professional profile, projects, methods and credentials. Preferred link when sharing the portfolio.
+- [German portfolio](https://winnie-griesbach.github.io/de/): German version.
+- [Recent updates](https://winnie-griesbach.github.io/en/updates/): Dated commerce and search analyses with sources and context.
+- [Resume (PDF)](https://winnie-griesbach.github.io/assets/resume/Winnie-Griesbach-Resume.pdf): One-page professional resume.
+
+## Selected work
+- DDZ: Shopify store, fence and privacy-screen configurators, Price Check, cart reliability, QA and measurement. Orders with configurator items had about 36% higher average order value in the 4 September–9 December 2026 observation period; small observational sample.
+- DDZ: Organic Google clicks rose from 74 to 351 across the launch/relaunch comparison (June–September 2026); the periods differ in length.
+- ZS24: Product/category Google clicks rose 19.1% year over year for 3 September–2 December 2026 while total clicks declined 8.1%.
+
+## Interpretation
+Sources and dates belong to each result. Relative commerce results do not disclose absolute revenue or order totals. Observational changes are distinct from causal test results. Consult the current portfolio rather than treating older snapshots as current metrics.
+
+## Contact
+- [Email](mailto:winnie.griesbach@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/winnie-griesbach)

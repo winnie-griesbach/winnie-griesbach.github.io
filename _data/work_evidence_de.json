@@ -1,5 +1,265 @@
 [
   {
+    "id": "guided-commerce-order-proof",
+    "milestone": "Abgeschlossene Bestellungen mit Konfigurator-Nutzung identifiziert",
+    "problem": "Für die Planungstools brauchte es einen Nachweis der Nutzung in tatsächlichen abgeschlossenen Bestellungen.",
+    "solution": "Bezahlte Onlinebestellungen nach Erstattungen vom 4. September–9. Dezember 2026 in Shopify und BigQuery geprüft. Etwa jede fünfte enthielt Konfiguratorartikel; diese Bestellungen machten 24 % des Umsatzes aus.",
+    "insight": "Anhand der Bestellkennzeichnung vergleiche ich die Konfiguratornutzung mit anderen Onlinebestellungen.",
+    "areas": [
+      "Product / Tools",
+      "CRO",
+      "E-Commerce"
+    ],
+    "project": "Dein-Doppelstabmattenzaun.de",
+    "system": "Shopify"
+  },
+  {
+    "id": "gsc-relaunch-growth",
+    "milestone": "Organisches Suchwachstum rund um den Design-Relaunch dokumentiert",
+    "problem": "Der neue Shop brauchte datierte Nachweise seiner Entwicklung in der Google-Suche.",
+    "solution": "GSC-Vergleich: 08. Jun – 30. Jul 2026 mit 74 Klicks, 2.729 Impressionen, CTR 2,7 % und Position 39,4; 31. Jul – 24. Sep mit 351 Klicks, 19.694 Impressionen, CTR 1,8 % und Position 18,1.",
+    "insight": "Ich halte beide Beobachtungszeiträume sichtbar, um das Suchwachstum einzuordnen.",
+    "areas": [
+      "SEO",
+      "Analytics",
+      "E-Commerce"
+    ],
+    "project": "Dein-Doppelstabmattenzaun.de",
+    "system": "Shopify"
+  },
+  {
+    "id": "zs24-page-type-analysis",
+    "project": "Zaehlerschrank24.de",
+    "system": "Magento",
+    "areas": [
+      "SEO",
+      "Analytics",
+      "E-Commerce"
+    ],
+    "milestone": "Wachstum kaufnaher Seiten vom Gesamttraffic getrennt",
+    "problem": "Gesamttraffic verdeckte unterschiedliche Entwicklungen der Seitentypen.",
+    "solution": "Dokumentierter GSC-Vorjahresvergleich, 3. September bis 2. Dezember: Produkt-/Kategorieklicks von 132.430 auf 157.745 (+19,1 %), Gesamtklicks minus 8,1 %.",
+    "insight": "Die Trennung nach Seitentypen schafft eine klarere Grundlage für die Priorisierung kaufnaher Inhalte."
+  },
+  {
+    "id": "shopify-ga4-source-of-truth",
+    "milestone": "Shopify-Bestellungen mit der GA4-Tracking-Abdeckung verglichen",
+    "problem": "Tracking-Berichte erfassten nicht alle tatsächlichen Bestellungen.",
+    "solution": "Shopify-Bestellungen mit GA4-Käufen im gleichen Zeitraum verglichen und unvollständige Tracking-Abdeckung erkannt.",
+    "insight": "Shopify ist die operative Datenquelle. GA4 zeigt einen Teil des erfassten Kaufverhaltens. Attributionswerte dürfen nicht zum tatsächlichen Umsatz addiert werden.",
+    "areas": [
+      "Analytics",
+      "E-Commerce",
+      "CRO"
+    ],
+    "project": "Dein-Doppelstabmattenzaun.de",
+    "system": "Shopify"
+  },
+  {
+    "id": "configurator-concept",
+    "project": "Dein-Doppelstabmattenzaun.de",
+    "system": "Shopify",
+    "milestone": "Projektbezogenen Zaunkonfigurator aus echten Planungsfragen entwickelt",
+    "problem": "Zaunkauf erfordert Lösungen für Länge, Ecken, Montage, Zuschnitt und Zubehör.",
+    "solution": "Konfiguration um das tatsächliche Kundenprojekt statt um ein klassisches Variantenformular strukturiert.",
+    "insight": "Komplexe Produkte werden verständlicher, wenn die Oberfläche die reale Aufgabe abbildet.",
+    "areas": [
+      "UX / Customer Journey",
+      "CRO",
+      "Product / Tools",
+      "E-Commerce"
+    ]
+  },
+  {
+    "id": "privacy-configurator",
+    "project": "Dein-Doppelstabmattenzaun.de",
+    "system": "Shopify",
+    "milestone": "Sichtschutzkonfigurator in die Zaunplanung integriert",
+    "problem": "Sichtschutz gehört zum Projekt, braucht aber eigene Material- und Gestaltungsentscheidungen.",
+    "solution": "Eigenen Ablauf mit Farben und Mustern entwickelt und mit der Zaunplanung verbunden.",
+    "insight": "Ein bestehendes Projekt zu erweitern schafft mehr Nutzen als getrennte Journeys.",
+    "areas": [
+      "Product / Tools",
+      "UX / Customer Journey",
+      "CRO",
+      "E-Commerce"
+    ]
+  },
+  {
+    "id": "geometry-logic",
+    "project": "Dein-Doppelstabmattenzaun.de",
+    "system": "Shopify",
+    "milestone": "Berechnungslogik für Mattenraster, Zuschnitt und Richtungswechsel gebaut",
+    "problem": "Grundstücke passen nicht immer zu Standardmatten oder 90-Grad-Winkeln.",
+    "solution": "Regeln für Mattenanzahl, Zuschnitt, Ecken und Richtungswechsel entwickelt.",
+    "insight": "Ein nützlicher Konfigurator berücksichtigt reale Ausnahmen.",
+    "areas": [
+      "Product / Tools",
+      "Technical Implementation",
+      "UX / Customer Journey",
+      "E-Commerce"
+    ]
+  },
+  {
+    "id": "magento-variant-url-qa",
+    "milestone": "URL-Wechsel bei der Variantenauswahl diagnostiziert",
+    "problem": "Die Variantenauswahl änderte die sichtbare URL entgegen der vorgesehenen Elternprodukt-Struktur.",
+    "solution": "Modulverhalten eingegrenzt, einen rückbaubaren Workaround erprobt und URL, Überschrift, Beschreibung, SKU und Preis geprüft.",
+    "insight": "Ich prüfe Frontend und Kaufablauf, während der Entwickler dauerhafte Moduländerungen umsetzt.",
+    "areas": [
+      "SEO",
+      "UX / Customer Journey",
+      "Technical Implementation"
+    ],
+    "project": "Zaehlerschrank24.de",
+    "system": "Magento"
+  },
+  {
+    "id": "gira-product-families",
+    "milestone": "Produktfamilien aus einem Export mit 933 Produkten strukturiert",
+    "problem": "Der Katalog enthielt überlappende Produktseiten sowie unvollständige oder widersprüchliche Merkmale.",
+    "solution": "88 mögliche Variantenfamilien identifiziert; im neuen Testkatalog 15 Variantenprodukte und die Zusammenführung von 23 Bundle-Seiten in sechs Bundles erprobt.",
+    "insight": "Produktmodellierung verbindet Kundenwahl, Datenqualität und Suchstruktur; diese Ergebnisse wurden im Testkatalog geprüft.",
+    "areas": [
+      "SEO",
+      "Product / Tools",
+      "E-Commerce"
+    ],
+    "project": "Zaehlerschrank24.de",
+    "system": "Magento"
+  },
+  {
+    "id": "pmax-pause",
+    "project": "Dein-Doppelstabmattenzaun.de",
+    "system": "Shopify",
+    "milestone": "PMax nach hohem Traffic ohne Käufe pausiert",
+    "problem": "Rund 50.000 Impressionen und 1.300 Klicks erzeugten keine verifizierten Käufe bei weiterlaufenden Kosten.",
+    "solution": "Kampagne gestoppt, Traffic-Qualität neu bewertet und kontrolliertere Search-Tests priorisiert.",
+    "insight": "Impressionen und Klicks sind kein Erfolg, wenn das Geschäftsergebnis fehlt.",
+    "areas": [
+      "Analytics",
+      "Paid Media",
+      "CRO",
+      "Digital Marketing"
+    ]
+  },
+  {
+    "id": "planning-search-campaign",
+    "project": "Dein-Doppelstabmattenzaun.de",
+    "system": "Shopify",
+    "milestone": "Eigene Search-Kampagne für Planungstools gestartet",
+    "problem": "Kunden mit Planungsabsicht brauchten einen direkten Weg von Google zu den Tools.",
+    "solution": "Getrennte Anzeigengruppen für Zaunplanung, Preischeck und Sichtschutzkonfiguration erstellt.",
+    "insight": "Digitale Beratungstools können eigene Suchintentionen bedienen und sollten getrennt gemessen werden.",
+    "areas": [
+      "Paid Media",
+      "SEO",
+      "Analytics",
+      "Product / Tools",
+      "Digital Marketing"
+    ]
+  },
+  {
+    "id": "duplicate-purchase",
+    "project": "Dein-Doppelstabmattenzaun.de",
+    "system": "Shopify",
+    "milestone": "Doppelte Kaufmessung entfernt",
+    "problem": "Shopify-Apps, Pixel, GA4 und Ads konnten Kaufereignisse parallel senden.",
+    "solution": "Direkte Messwege reduziert und Ereignissteuerung über GTM zentralisiert.",
+    "insight": "ROAS und Conversion-Analyse brauchen ein vertrauenswürdiges Ereignismodell.",
+    "areas": [
+      "Analytics",
+      "CRO",
+      "Paid Media",
+      "Technical Implementation"
+    ]
+  },
+  {
+    "id": "theme-migration-regressions",
+    "project": "Dein-Doppelstabmattenzaun.de",
+    "system": "Shopify",
+    "milestone": "Funktionierende Anpassungen bei Theme-Migration und Regressionen geschützt",
+    "problem": "Ein Impulse-Update und spätere übereinanderliegende Patches konnten Branding verlieren oder Desktop-/Mobile-Regressionen auslösen.",
+    "solution": "Das neue Theme separat geprüft, fehlende Elemente rekonstruiert, individuellen Code gekennzeichnet und aktuelle Live-Kopien als Basis für unveröffentlichte Entwicklung und erneute Tests genutzt.",
+    "insight": "Eine gespeicherte Änderung ist noch kein geprüftes Ergebnis. Betroffene Journeys testen und nach Veröffentlichung einen neuen Ausgangsstand definieren.",
+    "areas": [
+      "Technical Implementation",
+      "UX / Customer Journey",
+      "E-Commerce"
+    ]
+  },
+  {
+    "id": "accessibility-keyboard-qa",
+    "project": "Dein-Doppelstabmattenzaun.de",
+    "system": "Shopify",
+    "milestone": "Zugänglichkeit und Tastaturbedienung in QA aufgenommen",
+    "problem": "Tools und Shop mussten über Mausbedienung am Desktop hinaus verständlich und bedienbar sein.",
+    "solution": "Tastaturnavigation, Fokus, Labels, Eingaben, Fehlerkommunikation, mobile Bedienung und Konfiguratorinteraktion in QA ergänzt.",
+    "insight": "Tastatur- und Interaktionsprüfungen gehören zur laufenden QA; manuelle Nutzung ergänzt automatisierte Tests.",
+    "areas": [
+      "UX / Customer Journey",
+      "Technical Implementation",
+      "CRO"
+    ]
+  },
+  {
+    "id": "product-imagery",
+    "project": "Dein-Doppelstabmattenzaun.de",
+    "system": "Shopify",
+    "milestone": "Einheitliches Produktbildsystem entwickelt",
+    "problem": "Uneinheitliche Bilder erschwerten den Vergleich von Produkten, Farben und Montagedetails.",
+    "solution": "Wiederholbaren Standard für Abstand, Hintergrund, Schatten und Produktgenauigkeit definiert.",
+    "insight": "Einheitliche Produktbilder verbessern Wiedererkennung und Variantenverständnis bei technischer Genauigkeit.",
+    "areas": [
+      "E-Commerce",
+      "UX / Customer Journey",
+      "Product / Tools"
+    ]
+  },
+  {
+    "id": "manufacturer-framework",
+    "project": "Zaehlerschrank24.de",
+    "system": "TYPO3 + Magento",
+    "milestone": "Wiederverwendbares Hersteller-Content-Framework erstellt",
+    "problem": "Herstellerseiten brauchten Konsistenz und gleichzeitig eigenständige Inhalte.",
+    "solution": "Seitenlogik, Einstiegsinhalte, Sprungnavigation und FAQs standardisiert; Herstellerinhalte individuell gehalten.",
+    "insight": "Standardisierte Struktur kann spezifische Inhalte und Qualität skalieren.",
+    "areas": [
+      "SEO",
+      "UX / Customer Journey",
+      "E-Commerce"
+    ]
+  },
+  {
+    "id": "content-commerce-funnel",
+    "project": "Zaehlerschrank24.de",
+    "system": "TYPO3 + Magento",
+    "milestone": "Weg von der Informationsseite zum Shop entwickelt",
+    "problem": "Technische Information bot keinen klaren nächsten Schritt zur passenden Lösung.",
+    "solution": "Shop-CTAs und interne Links von der Sicherheitsfrage zum passenden Angebot ergänzt.",
+    "insight": "Beratungsseiten brauchen einen bewussten nächsten Schritt.",
+    "areas": [
+      "UX / Customer Journey",
+      "CRO",
+      "SEO",
+      "E-Commerce"
+    ]
+  },
+  {
+    "id": "b2b-context-validation",
+    "project": "Dein-Doppelstabmattenzaun.de",
+    "system": "Shopify",
+    "milestone": "B2B-Katalogkontext und Komponenten-Konsistenz geprüft",
+    "problem": "Der hybride B2C-/B2B-Shop benötigte eindeutige Artikel, Stückzahlen und kontextabhängige Preise, ohne eine zweite fest codierte Preisliste in den Tools.",
+    "solution": "Kundentags und Katalogkontext genutzt, Pfosten-SKUs und Befestigungsmengen anhand vorgegebener Komponentenpreise geprüft und die Tools in beiden Kundenkontexten getestet.",
+    "insight": "Ich prüfe technische Umsetzung und Preiskonsistenz anhand der betrieblichen Preisliste.",
+    "areas": [
+      "E-Commerce",
+      "Technical Implementation",
+      "Product / Tools"
+    ]
+  },
+  {
     "id": "shipping-regression-december",
     "project": "Dein-Doppelstabmattenzaun.de",
     "system": "Shopify",
@@ -25,7 +285,7 @@
     "milestone": "Pfosten-Bundles für konsistente Befestigungsmengen getestet",
     "problem": "Separate Warenkorbpositionen konnten nach dem Entfernen eines Pfostens Befestigungsteile zurücklassen.",
     "solution": "Bundle-Varianten und sichtbare Inhaltshinweise über Produktseite, Preischeck, Konfigurator und Warenkorb in einer Theme-Kopie getestet.",
-    "insight": "Stand der Übergabe vom 3. Dezember: 36 App-Bundles noch abzugleichen, danach Live-Prüfung von Bestand und Packliste. Getestete Logik ist noch kein bestätigter Livegang."
+    "insight": "Nächster Schritt: App-Bundles abgleichen, danach Bestand und Packliste mit einer Live-Bestellung prüfen."
   },
   {
     "id": "b2b-vat-context",
@@ -51,22 +311,8 @@
     ],
     "milestone": "Breitere Produkt- und Ratgeber-Sichtbarkeit dokumentiert",
     "problem": "Für den jungen Shop wurden aktuelle, datierte Suchnachweise benötigt.",
-    "solution": "SISTRIX-Snapshot vom 3. Dezember: 112 Keywords weltweit, 106 deutsche Keywords und Sichtbarkeitsindex 0,0004.",
+    "solution": "SISTRIX, 8. Dezember 2026: 112 Keywords weltweit, 106 deutsche Keywords und Sichtbarkeitsindex 0,0130.",
     "insight": "Externe Sichtbarkeitswerte sind weder Verkäufe noch GA4-Sitzungen oder isolierte Wirkungsnachweise des Redesigns."
-  },
-  {
-    "id": "zs24-page-type-analysis",
-    "project": "Zaehlerschrank24.de",
-    "system": "Magento",
-    "areas": [
-      "SEO",
-      "Analytics",
-      "E-Commerce"
-    ],
-    "milestone": "Wachstum kaufnaher Seiten vom Gesamttraffic getrennt",
-    "problem": "Gesamttraffic verdeckte unterschiedliche Entwicklungen der Seitentypen.",
-    "solution": "Dokumentierter GSC-Vorjahresvergleich, 3. September bis 2. Dezember: Produkt-/Kategorieklicks von 132.430 auf 157.745 (+19,1 %), Gesamtklicks minus 8,1 %.",
-    "insight": "Der Anstieg fällt zeitlich mit Seitenverbesserungen zusammen. Er isoliert deren Wirkung nicht und belegt kein Umsatzwachstum."
   },
   {
     "id": "zs24-reusable-content",
@@ -114,7 +360,7 @@
     "id": "openai-ads-test",
     "milestone": "OpenAI Ads als neuen Akquisekanal eingerichtet",
     "problem": "Ein neuer Akquisekanal benötigte einen kontrollierten Aufbau und eine klare Messgrenze.",
-    "solution": "Kampagne und serverseitigen Bestellereignis-Test eingerichtet. Kampagne am 26. November 2026 deaktiviert. API-Validierung erfolgreich; verifizierte Auslieferungs-, Ausgaben- und Kaufattributionsdaten lagen nicht vor.",
+    "solution": "Kampagne und serverseitigen Bestellereignis-Test eingerichtet. API-Validierung erfolgreich; Kampagne am 26. November 2026 beendet.",
     "insight": "Technische Integration, Kampagnenstatus und nachgewiesene Geschäftsleistung getrennt bewerten.",
     "areas": [
       "Paid Media",
@@ -129,7 +375,7 @@
     "milestone": "Serverseitige Bestellereignis-Integration validiert",
     "problem": "Die Werbemessung benötigte einen serverseitigen Datenfluss für Bestellereignisse.",
     "solution": "Shopify-Bestellereignisse über Google Cloud Run mit einer Conversion-API verbunden; das Validierungsereignis wurde angenommen.",
-    "insight": "Erfolgreiche API-Validierung belegt noch keine echte Kaufattribution. Reale Bestellereignisse und Ereignisqualität bleiben eigene Prüfungen.",
+    "insight": "API-Validierung erfolgreich; als Nächstes prüfe ich Ereigniszustellung und Attribution anhand von Live-Bestellungen.",
     "areas": [
       "Analytics",
       "Technical Implementation",
@@ -139,38 +385,10 @@
     "system": "Shopify"
   },
   {
-    "id": "gira-product-families",
-    "milestone": "Produktfamilien aus einem Export mit 933 Produkten strukturiert",
-    "problem": "Der Katalog enthielt überlappende Produktseiten sowie unvollständige oder widersprüchliche Merkmale.",
-    "solution": "88 mögliche Variantenfamilien identifiziert; im neuen Testkatalog 15 Variantenprodukte und die Zusammenführung von 23 Bundle-Seiten in sechs Bundles erprobt.",
-    "insight": "Produktmodellierung verbindet Kundenauswahl, Datenqualität und indexierbare Seitenstruktur. Dies war ein Testkatalog-Ergebnis, kein Live-Rollout.",
-    "areas": [
-      "SEO",
-      "Product / Tools",
-      "E-Commerce"
-    ],
-    "project": "Zaehlerschrank24.de",
-    "system": "Magento"
-  },
-  {
-    "id": "magento-variant-url-qa",
-    "milestone": "URL-Wechsel bei der Variantenauswahl diagnostiziert",
-    "problem": "Die Variantenauswahl änderte die sichtbare URL entgegen der vorgesehenen Elternprodukt-Struktur.",
-    "solution": "Modulverhalten eingegrenzt, einen rückbaubaren Workaround erprobt und URL, Überschrift, Beschreibung, SKU und Preis geprüft.",
-    "insight": "Frontend-Diagnose und Kaufprozess-Prüfung ergänzen Backend-Einstellungen. Dauerhafte Moduländerungen bleiben Entwickleraufgabe.",
-    "areas": [
-      "SEO",
-      "UX / Customer Journey",
-      "Technical Implementation"
-    ],
-    "project": "Zaehlerschrank24.de",
-    "system": "Magento"
-  },
-  {
     "id": "magento-migration-replay",
     "milestone": "Katalogarbeiten für die Übernahme nach der Migration vorbereitet",
     "problem": "Die Migration ersetzt den Testkatalog; erprobte Änderungen benötigten daher einen wiederholbaren Übergabeweg.",
-    "solution": "Abhängigkeiten von Attribut- und Produktimporten, Medienvoraussetzungen und QA nach der Migration dokumentiert. Weiterleitungsplanung und erneutes Einspielen bleiben Folgeaufgaben.",
+    "solution": "Attribut- und Produktimport-Abhängigkeiten, Medienvoraussetzungen und Prüfungen nach Migration dokumentiert. Nächste Schritte: Weiterleitungsplan und erneute Migration.",
     "insight": "Ein Testkatalog ist eine Generalprobe. Die Migration benötigt eine kontrollierte Reihenfolge und eine erneute Prüfung vor Veröffentlichung.",
     "areas": [
       "SEO",
@@ -179,20 +397,6 @@
     ],
     "project": "Zaehlerschrank24.de",
     "system": "Magento"
-  },
-  {
-    "id": "guided-commerce-order-proof",
-    "milestone": "Abgeschlossene Bestellungen mit Konfigurator-Nutzung identifiziert",
-    "problem": "Für die Planungstools brauchte es einen Nachweis der Nutzung in tatsächlichen abgeschlossenen Bestellungen.",
-    "solution": "Bestellprüfung vom 2. Oktober: drei Zaunkonfigurator- und eine Sichtschutzkonfigurator-Bestellung mit rund 3.219,13 € gemeinsamem Bestellwert.",
-    "insight": "Identifizierte Tool-Nutzung stützt den Case. Zusätzlicher Umsatz, Conversion-Steigerung oder Akquisekanal lassen sich daraus nicht isolieren.",
-    "areas": [
-      "Product / Tools",
-      "CRO",
-      "E-Commerce"
-    ],
-    "project": "Dein-Doppelstabmattenzaun.de",
-    "system": "Shopify"
   },
   {
     "id": "local-seo-journey",
@@ -222,25 +426,11 @@
     "system": "Shopify"
   },
   {
-    "id": "shopify-ga4-source-of-truth",
-    "milestone": "Shopify-Bestellungen mit der GA4-Tracking-Abdeckung verglichen",
-    "problem": "Tracking-Berichte erfassten nicht alle tatsächlichen Bestellungen.",
-    "solution": "Gleicher Zeitraum, 29. Sep – 05. Okt 2026: Shopify verzeichnete 7 Bestellungen / 7.079,21 €; GA4 erfasste 3 Käufe / 3.841,81 €.",
-    "insight": "Shopify ist die operative Datenquelle. GA4 zeigt einen Teil des erfassten Kaufverhaltens. Attributionswerte dürfen nicht zum tatsächlichen Umsatz addiert werden.",
-    "areas": [
-      "Analytics",
-      "E-Commerce",
-      "CRO"
-    ],
-    "project": "Dein-Doppelstabmattenzaun.de",
-    "system": "Shopify"
-  },
-  {
     "id": "planning-tools-attribution",
     "milestone": "Attribution von Planning Tools Search und Shopping verglichen",
     "problem": "Kampagnenentscheidungen brauchten mehr als Klicks und Impressionen.",
-    "solution": "29. Sep – 05. Okt 2026: Planning Tools Search mit 336 Klicks, 146,30 € Kosten, 1 Ads-Conversion, 962,49 € Wert und ROAS 6,58; Shopping Bestseller mit 90 Klicks, 140,16 € Kosten und 0 Conversions.",
-    "insight": "Planning Tools Search zeigte in diesem Zeitraum die stärkere zugeordnete Leistung. Regional Search bleibt eine frühe Beobachtung mit kleiner Stichprobe.",
+    "solution": "Planning Tools Search und Shopping Bestseller vom 29. September–5. Oktober 2026 verglichen. Planning Tools Search erfasste zugeordnete Käufe; Shopping Bestseller nicht.",
+    "insight": "Der Kampagnenvergleich unterstützte die Budgetverteilung; der Beobachtungszeitraum ist historisch.",
     "areas": [
       "Paid Media",
       "Analytics",
@@ -253,24 +443,10 @@
     "id": "ai-referral-purchase",
     "milestone": "Erfassten Kauf über einen KI-Verweis beobachtet",
     "problem": "KI-basierte Entdeckung brauchte messbare Belege statt pauschaler Sichtbarkeitsbehauptungen.",
-    "solution": "AI Assistant / chatgpt.com vom 29. Sep – 05. Okt 2026 geprüft: 17 Sitzungen, 13 Tool-Interaktionen, 1 Kauf und 876,08 € Umsatz.",
+    "solution": "Erfassten Traffic über Verweise von chatgpt.com geprüft und einen Kauf im Zeitraum 29. September–5. Oktober 2026 identifiziert.",
     "insight": "Ein erfasster Kauf ist eine hilfreiche Beobachtung, kein allgemeiner GEO-/AI-Search-Erfolgsbeleg. Er gehört zum Commerce-Ergebnis und ist kein zusätzlicher Umsatz.",
     "areas": [
       "GEO / AEO / AI Search",
-      "Analytics",
-      "E-Commerce"
-    ],
-    "project": "Dein-Doppelstabmattenzaun.de",
-    "system": "Shopify"
-  },
-  {
-    "id": "gsc-relaunch-growth",
-    "milestone": "Organisches Suchwachstum rund um den Design-Relaunch dokumentiert",
-    "problem": "Der neue Shop brauchte datierte Nachweise seiner Entwicklung in der Google-Suche.",
-    "solution": "GSC-Vergleich: 08. Jun – 30. Jul 2026 mit 74 Klicks, 2.729 Impressionen, CTR 2,7 % und Position 39,4; 31. Jul – 24. Sep mit 351 Klicks, 19.694 Impressionen, CTR 1,8 % und Position 18,1.",
-    "insight": "Sichtbarkeit und Klicks stiegen nach dem Relaunch am 31. Juli. Unterschiedliche Zeitraumlängen und parallele Arbeit erlauben keine isolierte Ursachenaussage zum Redesign. GSC ist die primäre Quelle für die Google-Suche.",
-    "areas": [
-      "SEO",
       "Analytics",
       "E-Commerce"
     ],
@@ -337,20 +513,6 @@
     ]
   },
   {
-    "id": "product-imagery",
-    "project": "Dein-Doppelstabmattenzaun.de",
-    "system": "Shopify",
-    "milestone": "Einheitliches Produktbildsystem entwickelt",
-    "problem": "Uneinheitliche Bilder erschwerten den Vergleich von Produkten, Farben und Montagedetails.",
-    "solution": "Wiederholbaren Standard für Abstand, Hintergrund, Schatten und Produktgenauigkeit definiert.",
-    "insight": "Einheitliche Produktbilder verbessern Wiedererkennung und Variantenverständnis bei technischer Genauigkeit.",
-    "areas": [
-      "E-Commerce",
-      "UX / Customer Journey",
-      "Product / Tools"
-    ]
-  },
-  {
     "id": "shipping-cart",
     "project": "Dein-Doppelstabmattenzaun.de",
     "system": "Shopify",
@@ -377,36 +539,6 @@
       "UX / Customer Journey",
       "E-Commerce",
       "Technical Implementation"
-    ]
-  },
-  {
-    "id": "duplicate-purchase",
-    "project": "Dein-Doppelstabmattenzaun.de",
-    "system": "Shopify",
-    "milestone": "Doppelte Kaufmessung entfernt",
-    "problem": "Shopify-Apps, Pixel, GA4 und Ads konnten Kaufereignisse parallel senden.",
-    "solution": "Direkte Messwege reduziert und Ereignissteuerung über GTM zentralisiert.",
-    "insight": "ROAS und Conversion-Analyse brauchen ein vertrauenswürdiges Ereignismodell.",
-    "areas": [
-      "Analytics",
-      "CRO",
-      "Paid Media",
-      "Technical Implementation"
-    ]
-  },
-  {
-    "id": "pmax-pause",
-    "project": "Dein-Doppelstabmattenzaun.de",
-    "system": "Shopify",
-    "milestone": "PMax nach hohem Traffic ohne Käufe pausiert",
-    "problem": "Rund 50.000 Impressionen und 1.300 Klicks erzeugten keine verifizierten Käufe bei weiterlaufenden Kosten.",
-    "solution": "Kampagne gestoppt, Traffic-Qualität neu bewertet und kontrolliertere Search-Tests priorisiert.",
-    "insight": "Impressionen und Klicks sind kein Erfolg, wenn das Geschäftsergebnis fehlt.",
-    "areas": [
-      "Analytics",
-      "Paid Media",
-      "CRO",
-      "Digital Marketing"
     ]
   },
   {
@@ -482,36 +614,6 @@
     ]
   },
   {
-    "id": "configurator-concept",
-    "project": "Dein-Doppelstabmattenzaun.de",
-    "system": "Shopify",
-    "milestone": "Projektbezogenen Zaunkonfigurator aus echten Planungsfragen entwickelt",
-    "problem": "Zaunkauf erfordert Lösungen für Länge, Ecken, Montage, Zuschnitt und Zubehör.",
-    "solution": "Konfiguration um das tatsächliche Kundenprojekt statt um ein klassisches Variantenformular strukturiert.",
-    "insight": "Komplexe Produkte werden verständlicher, wenn die Oberfläche die reale Aufgabe abbildet.",
-    "areas": [
-      "UX / Customer Journey",
-      "CRO",
-      "Product / Tools",
-      "E-Commerce"
-    ]
-  },
-  {
-    "id": "geometry-logic",
-    "project": "Dein-Doppelstabmattenzaun.de",
-    "system": "Shopify",
-    "milestone": "Berechnungslogik für Mattenraster, Zuschnitt und Richtungswechsel gebaut",
-    "problem": "Grundstücke passen nicht immer zu Standardmatten oder 90-Grad-Winkeln.",
-    "solution": "Regeln für Mattenanzahl, Zuschnitt, Ecken und Richtungswechsel entwickelt.",
-    "insight": "Ein nützlicher Konfigurator berücksichtigt reale Ausnahmen.",
-    "areas": [
-      "Product / Tools",
-      "Technical Implementation",
-      "UX / Customer Journey",
-      "E-Commerce"
-    ]
-  },
-  {
     "id": "configurator-landing",
     "project": "Dein-Doppelstabmattenzaun.de",
     "system": "Shopify",
@@ -560,7 +662,7 @@
     "id": "price-to-configurator",
     "project": "Dein-Doppelstabmattenzaun.de",
     "system": "Shopify",
-    "milestone": "Übergang vom Preischeck zur vollständigen Konfiguration gestaltet",
+    "milestone": "Preischeck mit der vollständigen Projektkonfiguration verbunden",
     "problem": "Preisorientierte Besucher sollten bei vertiefter Planung nicht neu beginnen müssen.",
     "solution": "Preischeck als direkten Einstieg in die vollständige Zaunkonfiguration gestaltet.",
     "insight": "Gute Journeys erhalten den bisherigen Fortschritt.",
@@ -587,21 +689,6 @@
     ]
   },
   {
-    "id": "privacy-configurator",
-    "project": "Dein-Doppelstabmattenzaun.de",
-    "system": "Shopify",
-    "milestone": "Sichtschutzkonfigurator in die Zaunplanung integriert",
-    "problem": "Sichtschutz gehört zum Projekt, braucht aber eigene Material- und Gestaltungsentscheidungen.",
-    "solution": "Eigenen Ablauf mit Farben und Mustern entwickelt und mit der Zaunplanung verbunden.",
-    "insight": "Ein bestehendes Projekt zu erweitern schafft mehr Nutzen als getrennte Journeys.",
-    "areas": [
-      "Product / Tools",
-      "UX / Customer Journey",
-      "CRO",
-      "E-Commerce"
-    ]
-  },
-  {
     "id": "homepage-tools",
     "project": "Dein-Doppelstabmattenzaun.de",
     "system": "Shopify",
@@ -614,22 +701,6 @@
       "CRO",
       "E-Commerce",
       "Product / Tools"
-    ]
-  },
-  {
-    "id": "planning-search-campaign",
-    "project": "Dein-Doppelstabmattenzaun.de",
-    "system": "Shopify",
-    "milestone": "Eigene Search-Kampagne für Planungstools gestartet",
-    "problem": "Kunden mit Planungsabsicht brauchten einen direkten Weg von Google zu den Tools.",
-    "solution": "Getrennte Anzeigengruppen für Zaunplanung, Preischeck und Sichtschutzkonfiguration erstellt.",
-    "insight": "Digitale Beratungstools können eigene Suchintentionen bedienen und sollten getrennt gemessen werden.",
-    "areas": [
-      "Paid Media",
-      "SEO",
-      "Analytics",
-      "Product / Tools",
-      "Digital Marketing"
     ]
   },
   {
@@ -677,21 +748,6 @@
     ]
   },
   {
-    "id": "content-commerce-funnel",
-    "project": "Zaehlerschrank24.de",
-    "system": "TYPO3 + Magento",
-    "milestone": "Weg von der Informationsseite zum Shop entwickelt",
-    "problem": "Technische Information bot keinen klaren nächsten Schritt zur passenden Lösung.",
-    "solution": "Shop-CTAs und interne Links von der Sicherheitsfrage zum passenden Angebot ergänzt.",
-    "insight": "Beratungsseiten brauchen einen bewussten nächsten Schritt.",
-    "areas": [
-      "UX / Customer Journey",
-      "CRO",
-      "SEO",
-      "E-Commerce"
-    ]
-  },
-  {
     "id": "alarm-category",
     "project": "Zaehlerschrank24.de",
     "system": "Magento",
@@ -731,20 +787,6 @@
       "SEO",
       "Technical Implementation",
       "Analytics"
-    ]
-  },
-  {
-    "id": "manufacturer-framework",
-    "project": "Zaehlerschrank24.de",
-    "system": "TYPO3 + Magento",
-    "milestone": "Wiederverwendbares Hersteller-Content-Framework erstellt",
-    "problem": "Herstellerseiten brauchten Konsistenz und gleichzeitig eigenständige Inhalte.",
-    "solution": "Seitenlogik, Einstiegsinhalte, Sprungnavigation und FAQs standardisiert; Herstellerinhalte individuell gehalten.",
-    "insight": "Standardisierte Struktur kann spezifische Inhalte und Qualität skalieren.",
-    "areas": [
-      "SEO",
-      "UX / Customer Journey",
-      "E-Commerce"
     ]
   },
   {
@@ -838,20 +880,6 @@
     ]
   },
   {
-    "id": "accessibility-keyboard-qa",
-    "project": "Dein-Doppelstabmattenzaun.de",
-    "system": "Shopify",
-    "milestone": "Zugänglichkeit und Tastaturbedienung in QA aufgenommen",
-    "problem": "Tools und Shop mussten über Mausbedienung am Desktop hinaus verständlich und bedienbar sein.",
-    "solution": "Tastaturnavigation, Fokus, Labels, Eingaben, Fehlerkommunikation, mobile Bedienung und Konfiguratorinteraktion in QA ergänzt.",
-    "insight": "Zugänglichkeit gehört in technische QA und Interaktionsdesign. Praktische Umsetzung ohne formale Zertifizierung oder Konformitätsbehauptung.",
-    "areas": [
-      "UX / Customer Journey",
-      "Technical Implementation",
-      "CRO"
-    ]
-  },
-  {
     "id": "ai-search-content-structure",
     "project": "Dein-Doppelstabmattenzaun.de",
     "system": "Shopify",
@@ -872,7 +900,7 @@
     "system": "Shopify",
     "milestone": "Rechnungsprozesse getestet und nach Sufio-Tests auf Lexware Office gewechselt",
     "problem": "Für Bestellungen mussten Rechnung, Proforma, Storno und Gutschrift zuverlässig funktionieren. Eine einfache Anbindung allein genügte nicht.",
-    "solution": "Belegprozesse getestet, Lexware Office ausgewählt und die Steuerberaterübergabe vorbereitet. Fehlende Rechnungen später auf einen Vertragsausfall zurückgeführt und den Dienst reaktiviert.",
+    "solution": "Rechnungsabläufe getestet, Lexware Office ausgewählt und Unterlagen für die Buchhaltung vorbereitet. Fehlende Rechnungen auf eine Vertragsunterbrechung zurückgeführt und den Dienst wiederhergestellt.",
     "insight": "Commerce-Verantwortung umfasst auch operative Abhängigkeiten nach dem Checkout. Dies beschreibt Prozessprüfung und Umsetzung, keine rechtliche Konformitätszertifizierung.",
     "areas": [
       "E-Commerce",
@@ -921,20 +949,6 @@
     ]
   },
   {
-    "id": "b2b-context-validation",
-    "project": "Dein-Doppelstabmattenzaun.de",
-    "system": "Shopify",
-    "milestone": "B2B-Katalogkontext und Komponenten-Konsistenz geprüft",
-    "problem": "Der hybride B2C-/B2B-Shop benötigte eindeutige Artikel, Stückzahlen und kontextabhängige Preise, ohne eine zweite fest codierte Preisliste in den Tools.",
-    "solution": "Kundentags und Katalogkontext genutzt, Pfosten-SKUs und Befestigungsmengen anhand vorgegebener Komponentenpreise geprüft und die Tools in beiden Kundenkontexten getestet.",
-    "insight": "Umsetzung und Konsistenzprüfung arbeiten mit vorgegebenen Preisen. Daraus folgt weder Preisstrategie-Verantwortung noch Shopify-Plus-Erfahrung.",
-    "areas": [
-      "E-Commerce",
-      "Technical Implementation",
-      "Product / Tools"
-    ]
-  },
-  {
     "id": "consent-diagnostic-tests",
     "project": "Dein-Doppelstabmattenzaun.de",
     "system": "Shopify",
@@ -946,20 +960,6 @@
       "Analytics",
       "Technical Implementation",
       "UX / Customer Journey"
-    ]
-  },
-  {
-    "id": "theme-migration-regressions",
-    "project": "Dein-Doppelstabmattenzaun.de",
-    "system": "Shopify",
-    "milestone": "Funktionierende Anpassungen bei Theme-Migration und Regressionen geschützt",
-    "problem": "Ein Impulse-Update und spätere übereinanderliegende Patches konnten Branding verlieren oder Desktop-/Mobile-Regressionen auslösen.",
-    "solution": "Das neue Theme separat geprüft, fehlende Elemente rekonstruiert, individuellen Code gekennzeichnet und aktuelle Live-Kopien als Basis für unveröffentlichte Entwicklung und erneute Tests genutzt.",
-    "insight": "Eine gespeicherte Änderung ist noch kein geprüftes Ergebnis. Betroffene Journeys testen und nach Veröffentlichung einen neuen Ausgangsstand definieren.",
-    "areas": [
-      "Technical Implementation",
-      "UX / Customer Journey",
-      "E-Commerce"
     ]
   },
   {
@@ -1016,7 +1016,7 @@
     "areas": [
       "E-Commerce",
       "SEO",
-      "Paid Search"
+      "Paid Media"
     ]
   },
   {
@@ -1029,7 +1029,7 @@
     "insight": "Herkunft erhalten und diagnostische Interaktionen vom Geschäftsergebnis unterscheiden. Tool-Tracking wird nicht als abgeschlossener End-to-End-Audit dargestellt.",
     "areas": [
       "Analytics",
-      "Paid Search",
+      "Paid Media",
       "E-Commerce"
     ]
   },

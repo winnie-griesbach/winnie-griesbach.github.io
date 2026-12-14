@@ -9,7 +9,7 @@
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="alternate" hreflang="en" href="{{ '/en/' | absolute_url }}">
   <link rel="alternate" hreflang="de" href="{{ '/de/' | absolute_url }}">
-  <link rel="alternate" hreflang="x-default" href="{{ '/en/' | absolute_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">
   <meta name="theme-color" content="#f4efe7">
   <title>{{ page.title | escape }}</title>
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/media/optimized/favicon-32.png">
@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Baskerville:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/styles.css?v=e14b4b22cb29">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261214">
   <link rel="stylesheet" href="/assets/css/updates.css?v=20261210">
 </head>
 <body>
@@ -51,10 +51,12 @@
 <aside class="news-strip" aria-label="{{ updates_ui.latest }}"><div class="section-shell news-strip-inner"><span class="news-strip-label">{{ updates_ui.latest }}</span><a class="news-strip-link" href="/{{ page.lang }}/updates/#{{ latest_update.id }}" data-open-update="{{ latest_update.id }}"><span>{{ latest_update.title[page.lang] | escape }}</span><time datetime="{{ latest_update.date }}">{{ latest_update.date | date: '%d.%m.%Y' }}</time></a></div></aside>
 
 <main id="main">
+  <section class="recruiter-intro section-shell"><h1>Winnie Griesbach</h1><p class="target-roles">{{ copy.target_roles }}</p><p class="work-status">{{ copy.work_status }}</p></section>
+  {% include impact-cards.html %}
   <section class="hero section-shell">
     <div class="hero-copy reveal">
       <p class="eyebrow">{{ copy.positioning }}</p>
-      <h1>{{ copy.i_look_at_the }} <em>{{ copy.full_journey }}</em> {{ copy.not_just_isolated_touchpoints }}</h1>
+      <h2>{{ copy.i_look_at_the }} <em>{{ copy.full_journey }}</em> {{ copy.not_just_isolated_touchpoints }}</h2>
       <p class="hero-lede">{{ copy.i_connect_customer_understanding_data_and_implementatio }}</p>
       <div class="hero-actions">
         <a class="button button-primary" href="#case-study">{{ copy.see_the_flagship_case }}</a>
@@ -84,10 +86,15 @@
         <div class="profile-actions">
           <a class="button button-primary" href="#about">{{ copy.this_is_me }}</a>
           <a class="button button-ghost" href="https://www.linkedin.com/in/winnie-griesbach" target="_blank" rel="noopener">{{ copy.view_linkedin }}</a>
+        <a class="button button-ghost resume-download" href="/assets/resume/Winnie-Griesbach-Resume.pdf" download>{{ copy.download_resume }}</a>
         </div>
       </div>
     </aside>
   </section>
+
+
+
+  <aside id="reporting-method" class="reporting-box section-shell"><h2>{{ copy.reporting_title }}</h2><p>{{ copy.reporting_text }}</p></aside>
 
   <section class="lens-nav section-shell reveal" aria-label="{{ copy.accessible_4 | escape }}">
     <a id="people" href="#evidence" data-jump-filter="UX / Customer Journey">
@@ -169,6 +176,8 @@
           <p>{{ copy.audit_performance_text }}</p>
           <p class="audit-metrics">{{ copy.audit_performance_metrics }}</p>
           <p>{{ copy.audit_performance_limits }}</p>
+          <a class="audit-report-link" href="{{ site.data.performance_measurement.report }}" target="_blank" rel="noopener">{{ copy.audit_report_link }}</a>
+          <figure class="performance-proof"><a href="{{ site.data.performance_measurement.desktop.screenshot }}" target="_blank" rel="noopener"><img src="{{ site.data.performance_measurement.desktop.screenshot }}" alt="{{ copy.performance_screenshot_alt | escape }}" width="{{ site.data.performance_measurement.desktop.image_width }}" height="{{ site.data.performance_measurement.desktop.image_height }}" loading="lazy" decoding="async"><figcaption>{{ copy.performance_screenshot_caption }}</figcaption></a></figure>
         </article>
         <article class="journey-card reveal">
           <h4>{{ copy.audit_commerce_title }}</h4>
@@ -395,7 +404,7 @@
         <tbody id="evidence-body">
           {% assign evidence = site.data.work_evidence %}
           {% if page.lang == 'de' %}{% assign evidence = site.data.work_evidence_de %}{% endif %}
-          {% for record in evidence %}
+          {% for record in evidence limit:18 %}
           <tr>
             <td>{{ record.milestone | escape }}<div>{% for area in record.areas %}<span class="area-badge">{{ site.data.area_labels[page.lang][area] | default: area | escape }}</span>{% endfor %}</div></td>
             <td>{{ record.system | escape }}</td>
@@ -407,6 +416,7 @@
         </tbody>
       </table>
 
+      <noscript><details class="evidence-more"><summary>{{ copy.show_more_evidence }}</summary>{% for record in evidence offset:18 %}<article class="evidence-card"><h3>{{ record.milestone | escape }}</h3><p>{{ record.system | escape }}</p><p>{{ record.problem | escape }}</p><p>{{ record.solution | escape }}</p><p>{{ record.insight | escape }}</p></article>{% endfor %}</details></noscript>
       <div id="evidence-cards" class="evidence-cards"></div>
 
       <div id="evidence-empty" class="evidence-empty" hidden>
@@ -454,7 +464,7 @@
 
     <article class="milestone-card reveal">
       <div class="milestone-content">
-        <p class="milestone-label">{{ copy.ddz_google_search_console_comparison }}</p>
+        <p class="milestone-label" id="gsc-relaunch">{{ copy.ddz_google_search_console_comparison }}</p>
         <p class="milestone-number">74 <span>→</span> 351 <span>{{ copy.clicks }}</span></p>
         <h3>{{ copy.organic_growth_across_the_relaunch }}</h3>
         <div class="metrics-scroll" tabindex="0" role="region" aria-labelledby="gsc-comparison-caption"><table class="metrics-table">
@@ -471,6 +481,7 @@
 
 
 
+    <article id="zs24-search-metric" class="milestone-card reveal"><div class="milestone-content"><p class="milestone-label">ZS24 · Google Search Console · 3 Sep–2 Dec 2026</p><p class="milestone-number">{% if page.lang == 'de' %}+19,1 %{% else %}+19.1 %{% endif %}</p><h3>{{ copy.zs_search_title }}</h3><p>{{ copy.zs_search_text }}</p><p class="milestone-source">{{ copy.zs_visibility_update }}</p></div></article>
     {% for history in site.data.search_history %}
     <article class="milestone-card search-history reveal" id="search-history-{{ history.id }}" data-search-history aria-labelledby="search-title-{{ history.id }}">
       <div class="milestone-content">
@@ -510,7 +521,7 @@
     </article>
     {% endfor %}
 
-    <article class="milestone-card reveal">
+    <details class="milestone-card historical-milestone"><summary>{% if page.lang == 'de' %}Früherer Such-Meilenstein · September 2026{% else %}Earlier search milestone · September 2026{% endif %}</summary>    <article class="milestone-card reveal">
 
       <a
         class="milestone-image milestone-image-portrait"
@@ -544,7 +555,7 @@
         </p>
       </div>
 
-    </article>
+    </article></details>
 
   </div>
 
@@ -552,23 +563,11 @@
 
 
 <section id="performance" class="section-shell section-space">
-  <div class="section-heading compact reveal">
-    <p class="eyebrow">{{ copy.ddz_29_september_05_october_2026 }}</p>
-    <h2>{{ copy.use_the_right_source_for_the_decision }}</h2>
-    <p>{{ copy.shopify_records_actual_orders_and_revenue_ga4_and_googl }}</p>
-  </div>
+  <div class="section-heading compact reveal"><p class="eyebrow">{{ copy.ddz_29_september_05_october_2026 }}</p><h2>{{ copy.use_the_right_source_for_the_decision }}</h2><p>{{ copy.shopify_records_actual_orders_and_revenue_ga4_and_googl }}</p></div>
   <article class="journey-card reveal"><h3>{{ copy.analytics_method }}</h3><p>{{ copy.analytics_method_text }}</p></article>
   <div class="milestone-grid">
-    <article class="milestone-card reveal"><div class="milestone-content">
-      <h3>{{ copy.commerce_and_tracking }}</h3>
-      <dl class="metric-list"><div><dt>{{ copy.shopify_operational_source_of_truth }}</dt><dd>{{ copy.7_orders_7_079_21_revenue }}</dd></div><div><dt>{{ copy.ga4_captured_purchases }}</dt><dd>{{ copy.3_purchases_3_841_81_purchase_revenue }}</dd></div><div><dt>{{ copy.ai_assistant_chatgpt_com_tracked_referral }}</dt><dd>{{ copy.17_sessions_13_tool_interactions_1_purchase_876_08_reve }}</dd></div></dl>
-      <p>{{ copy.ga4_captured_only_part_of_shopify_s_order_and_revenue_v }}</p>
-    </div></article>
-    <article class="milestone-card reveal"><div class="milestone-content">
-      <h3>{{ copy.campaign_comparison }}</h3>
-      <dl class="metric-list"><div><dt>Planning Tools Search · Google Ads</dt><dd>{{ copy.336_clicks_146_30_cost_1_ads_conversion_962_49_conversi }}</dd></div><div><dt>Shopping Bestseller · Google Ads</dt><dd>{{ copy.90_clicks_140_16_cost_0_conversions }}</dd></div></dl>
-      <p>{{ copy.planning_tools_search_showed_stronger_attributed_perfor }}</p>
-    </div></article>
+    <article class="milestone-card reveal"><div class="milestone-content"><h3>{{ copy.commerce_and_tracking }}</h3><dl class="metric-list"><div><dt>{{ copy.shopify_operational_source_of_truth }}</dt><dd>{{ copy.analytics_commerce_result }}</dd></div><div><dt>{{ copy.ga4_captured_purchases }}</dt><dd>{{ copy.analytics_ga4_result }}</dd></div><div><dt>{{ copy.ai_assistant_chatgpt_com_tracked_referral }}</dt><dd>{{ copy.analytics_ai_result }}</dd></div></dl></div></article>
+    <article class="milestone-card reveal"><div class="milestone-content"><h3>{{ copy.campaign_comparison }}</h3><p>{{ copy.analytics_campaign_result }}</p><p>{{ copy.analytics_campaign_decision }}</p><p class="milestone-source">{{ copy.analytics_campaign_limit }}</p></div></article>
   </div>
 </section>
 
@@ -591,7 +590,7 @@
     </article>
   </div>
   <div class="audit-grid">
-    <article class="journey-card reveal"><h3>{{ copy.zs_search_title }}</h3><p>{{ copy.zs_search_text }}</p></article>
+    <article class="journey-card reveal"><h3>{{ copy.zs_search_title }}</h3><p>{% if page.lang == 'de' %}Ich trenne kaufnahe Seiten von Informationsinhalten, um unterschiedliche Suchentwicklungen zu erkennen und die nächsten Maßnahmen zu priorisieren.{% else %}I separate commercial pages from informational content to identify different search patterns and prioritize the next improvements.{% endif %}</p><a href="#zs24-search-metric">{{ copy.progress_i_can_document }}</a></article>
     <article class="journey-card reveal"><h3>{{ copy.zs_content_title }}</h3><p>{{ copy.zs_content_text }}</p></article>
   </div>
 
@@ -668,9 +667,7 @@
 
 </section>
 
-  <aside id="early-project" class="section-shell section-space-sm">
-    <div class="journey-card reveal"><p class="eyebrow">{{ copy.teacher_kicker }}</p><h3>{{ copy.teacher_title }}</h3><p>{{ copy.teacher_text }}</p></div>
-  </aside>
+
 
   <section id="credentials" class="credentials section-shell section-space">
     <div class="section-heading compact reveal">
@@ -749,6 +746,10 @@
     </div>
   </section>
 
+  <aside id="early-project" class="section-shell section-space-sm">
+    <div class="journey-card reveal"><p class="eyebrow">{{ copy.teacher_kicker }}</p><h3>{{ copy.teacher_title }}</h3><p>{{ copy.teacher_text }}</p></div>
+  </aside>
+
   <section class="ny-slider" aria-label="{{ copy.accessible_32 | escape }}">
     <div class="ny-slider-head section-shell">
       <p class="eyebrow">{{ copy.new_york_thread }}</p>
@@ -807,9 +808,9 @@
 </footer></div>
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Winnie Griesbach","url":{{ page.url | absolute_url | jsonify }},"sameAs":["https://www.linkedin.com/in/winnie-griesbach"],"jobTitle":"E-Commerce and SEO Specialist","knowsAbout":["E-Commerce","Customer Journey","UX","SEO","GEO / AEO","Analytics","Google Ads","Shopify Basic","Liquid","HTML","CSS","JSON"],"description":{{ page.description | jsonify }}}
+{"@context":"https://schema.org","@type":"Person","name":"Winnie Griesbach","url":{{ page.url | absolute_url | jsonify }},"sameAs":["https://www.linkedin.com/in/winnie-griesbach"],"jobTitle":"E-Commerce, SEO and CRO Specialist","knowsAbout":["E-Commerce","Customer Journey","UX","SEO","GEO / AEO","Analytics","Google Ads","Shopify Basic","Liquid","HTML","CSS","JSON"],"description":{{ page.description | jsonify }}}
 </script>
-<script src="/assets/js/script.js?v=0f181c6f6da4" defer></script>
+<script src="/assets/js/script.js?v=20261214" defer></script>
 <script src="/assets/js/updates.js?v=20261210" defer></script>
 </body>
 </html>

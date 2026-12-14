@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-14",
+  "captured_at": "2026-12-14T12:11:30+01:00",
+  "url": "https://dein-doppelstabmattenzaun.de/",
+  "tool": "PageSpeed Insights / Lighthouse 13.7.0",
+  "type": "lab",
+  "field_data_available": false,
+  "report": "https://pagespeed.web.dev/analysis/https-dein-doppelstabmattenzaun-de/ma35yt4z8dcrea4d4kjjr6?form_factor=mobile",
+  "mobile": {
+    "performance": 83,
+    "lcp_seconds": 4.4,
+    "cls": 0.009,
+    "fcp_seconds": 1.4,
+    "tbt_ms": 70,
+    "device": "Emulated Moto G Power",
+    "network": "Slow 4G"
+  },
+  "desktop": {
+    "performance": 82,
+    "lcp_seconds": 1.0,
+    "cls": 0.018,
+    "fcp_seconds": 0.6,
+    "tbt_ms": 360,
+    "device": "Emulated Desktop",
+    "network": "Custom throttling",
+    "screenshot": "/assets/media/ddz-pagespeed-desktop-2026-12-14.webp",
+    "image_width": 2048,
+    "image_height": 1366
+  }
+}

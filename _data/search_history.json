@@ -14,8 +14,8 @@
           "de": "0,0130"
         },
         "note": {
-          "en": "Products and guides rank for relevant searches. SISTRIX also reports 2 Google AI Mode and 2 AI Overviews citations. Its displayed change of over 200% has no confirmed comparison period here; it is not presented as growth since launch.",
-          "de": "Produkte und Ratgeber ranken für relevante Suchanfragen. SISTRIX weist außerdem je 2 Zitationen in Google AI Mode und AI Overviews aus. Für die angezeigte Veränderung von über 200 % ist der Vergleichszeitraum hier nicht bestätigt; sie wird nicht als Wachstum seit Launch dargestellt."
+          "en": "Products and guides rank for relevant searches. SISTRIX records two citations each in Google AI Mode and AI Overviews.",
+          "de": "Produkte und Ratgeber ranken für relevante Suchanfragen. SISTRIX verzeichnet je zwei Zitationen in Google AI Mode und AI Overviews."
         },
         "worldwide": {
           "en": "112",
@@ -27,11 +27,11 @@
         },
         "image": "/assets/media/sistrix-ddz-2026-12-08.webp",
         "image_alt": {
-          "en": "DDZ SISTRIX screenshot supplied December 8, 2026",
+          "en": "DDZ SISTRIX screenshot, December 8, 2026",
           "de": "DDZ-SISTRIX-Screenshot, bereitgestellt am 8. Dezember 2026"
         },
-        "width": 1198,
-        "height": 1864,
+        "width": null,
+        "height": null,
         "preview": "/assets/media/sistrix-ddz-2026-12-08.webp"
       },
       {
@@ -41,7 +41,7 @@
           "de": "0,0004"
         },
         "note": {
-          "en": "Dated figures from the supplied project record: visibility across products and advisory content.",
+          "en": "Dated project measurement: visibility across products and advisory content.",
           "de": "Datierte Werte aus der bereitgestellten Projektdokumentation: Sichtbarkeit über Produkte und Ratgeberinhalte."
         },
         "worldwide": {
@@ -76,8 +76,8 @@
           "en": "Historical DDZ SISTRIX screenshot, September 24, 2026",
           "de": "Historischer DDZ-SISTRIX-Screenshot vom 24. September 2026"
         },
-        "width": 2048,
-        "height": 1798,
+        "width": null,
+        "height": null,
         "preview": "/assets/media/optimized/milestone-sistrix-ddz-2026-09-24-960.webp"
       }
     ]
@@ -97,8 +97,8 @@
           "de": "3,096"
         },
         "note": {
-          "en": "Visibility has declined from the earlier documented growth phase. I am working on content structure, technical diagnosis and relaunch preparation with a Magento developer. Selected figures are transcribed from the supplied screenshot; a relaunch effect is not yet established.",
-          "de": "Die Sichtbarkeit ist gegenüber der früher dokumentierten Wachstumsphase zurückgegangen. Ich arbeite mit einem Magento-Entwickler an Inhaltsstruktur, technischer Fehleranalyse und Relaunch-Vorbereitung. Die ausgewählten Kennzahlen sind aus dem bereitgestellten Screenshot übernommen; eine Relaunch-Wirkung steht noch nicht fest."
+          "en": "The latest documented index is below the earlier growth phase. I am investigating content structure and technical issues with a Magento developer.",
+          "de": "Der letzte dokumentierte Index liegt unter dem Stand der früheren Wachstumsphase. Ich untersuche mit einem Magento-Entwickler Inhaltsstruktur und technische Probleme."
         },
         "worldwide": {
           "en": "37,339",
@@ -116,7 +116,7 @@
           "de": "3,185"
         },
         "note": {
-          "en": "Dated figures from the supplied project record. Search performance is assessed by page type, alongside the ongoing relaunch preparation.",
+          "en": "Dated project measurement. Search performance is assessed by page type, alongside the ongoing relaunch preparation.",
           "de": "Datierte Werte aus der bereitgestellten Projektdokumentation. Die Suchleistung wird nach Seitentyp eingeordnet, parallel zur laufenden Relaunch-Vorbereitung."
         },
         "worldwide": {
@@ -143,8 +143,8 @@
           "en": "Historical ZS24 visibility chart marking June 2023 and August 31, 2026",
           "de": "Historischer ZS24-Verlauf mit Messpunkten Juni 2023 und 31. August 2026"
         },
-        "width": 1584,
-        "height": 1164,
+        "width": null,
+        "height": null,
         "preview": "/assets/media/optimized/milestone-sistrix-zs24-960.webp"
       }
     ]
